@@ -6,7 +6,7 @@ OpenLine carries the owner's authority to the receiver and records the receiver'
 
 ## Research and publications
 
-**[Complete public research index (living bibliography)](RESEARCH.md)** — DOI-linked papers, computational research, reproducibility resources and the development from Coherence Dynamics to OpenLine and resource-bounded emergence.
+**[Public research index (living bibliography)](RESEARCH.md)** — DOI-linked papers, computational research, reproducibility resources and the development from Coherence Dynamics to OpenLine and resource-bounded emergence.
 
 ## Start here
 
