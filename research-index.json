@@ -1,6 +1,6 @@
 {
   "author": "Terrynce White",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "scope": "Existing public bibliographic records and public repository links only; resolve DOIs for canonical citation metadata. Initial inventory, not exhaustive.",
   "works": [
     {
@@ -89,6 +89,14 @@
       "doi": "10.5281/zenodo.24918591",
       "url": "https://doi.org/10.5281/zenodo.24918591",
       "note": "Public status confirmed by author; registry metadata not independently retrieved."
+    },
+    {
+      "year": 2026,
+      "label": "Alphabet-Sensitive Adaptive Cut Laws",
+      "doi": "10.5281/zenodo.24920351",
+      "url": "https://doi.org/10.5281/zenodo.24920351",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Alphabet-Sensitive Adaptive Cut Laws (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24920351"
     }
   ],
   "conceptDois": [
