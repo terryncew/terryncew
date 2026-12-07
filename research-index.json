@@ -1,7 +1,7 @@
 {
   "author": "Terrynce White",
   "updated": "2026-12-06",
-  "scope": "Public bibliographic records only; resolve DOIs for canonical citation metadata. Initial inventory, not exhaustive.",
+  "scope": "Existing public bibliographic records and public repository links only; resolve DOIs for canonical citation metadata. Initial inventory, not exhaustive.",
   "works": [
     {
       "year": 2025,
@@ -74,5 +74,370 @@
     "10.5281/zenodo.23219813",
     "10.5281/zenodo.24517740",
     "10.5281/zenodo.24884412"
+  ],
+  "publicProjects": [
+    {
+      "heading": "Applications and living systems",
+      "items": [
+        {
+          "name": "openline-genie",
+          "url": "https://github.com/terryncew/openline-genie",
+          "title": "OpenLine Genie & Living Projects"
+        },
+        {
+          "name": "openline-living-projects",
+          "url": "https://github.com/terryncew/openline-living-projects",
+          "title": "OpenLine Living Projects"
+        },
+        {
+          "name": "openline",
+          "url": "https://github.com/terryncew/openline",
+          "title": "openline"
+        },
+        {
+          "name": "openline-connect",
+          "url": "https://github.com/terryncew/openline-connect",
+          "title": "OpenLine Connect"
+        },
+        {
+          "name": "openline-world",
+          "url": "https://github.com/terryncew/openline-world",
+          "title": "OpenLine World"
+        },
+        {
+          "name": "openline-idea-layer",
+          "url": "https://github.com/terryncew/openline-idea-layer",
+          "title": "OpenLine Idea Layer"
+        },
+        {
+          "name": "openline-robot-academy",
+          "url": "https://github.com/terryncew/openline-robot-academy",
+          "title": "OpenLine Robot Academy"
+        },
+        {
+          "name": "openline-department-of-history",
+          "url": "https://github.com/terryncew/openline-department-of-history",
+          "title": "OpenLine Department of History"
+        },
+        {
+          "name": "openline-canon-coach",
+          "url": "https://github.com/terryncew/openline-canon-coach",
+          "title": "openline-canon-coach"
+        },
+        {
+          "name": "openline-discovery-market",
+          "url": "https://github.com/terryncew/openline-discovery-market",
+          "title": "openline-discovery-market"
+        },
+        {
+          "name": "openline-vote-lab",
+          "url": "https://github.com/terryncew/openline-vote-lab",
+          "title": "openline-vote-lab"
+        }
+      ]
+    },
+    {
+      "heading": "Energy, physical engineering and space",
+      "items": [
+        {
+          "name": "openline-energy",
+          "url": "https://github.com/terryncew/openline-energy",
+          "title": "OpenLine Energy — California Plug-In Solar Explorer"
+        },
+        {
+          "name": "openline-energy-autopilot",
+          "url": "https://github.com/terryncew/openline-energy-autopilot",
+          "title": "OpenLine Energy Autopilot"
+        },
+        {
+          "name": "openline-living-energy",
+          "url": "https://github.com/terryncew/openline-living-energy",
+          "title": "OpenLine Living Energy"
+        },
+        {
+          "name": "openline-physical-witness",
+          "url": "https://github.com/terryncew/openline-physical-witness",
+          "title": "OpenLine Sensors (Physical Witness)"
+        },
+        {
+          "name": "orbital-datacenter-001",
+          "url": "https://github.com/terryncew/orbital-datacenter-001",
+          "title": "Integrated Structural Thermal Management for Orbital Computing"
+        },
+        {
+          "name": "orbital-datacenter-002",
+          "url": "https://github.com/terryncew/orbital-datacenter-002",
+          "title": "Reusable Thermal-Structural Spines for Orbital Computing"
+        },
+        {
+          "name": "openline-invention-prototypes",
+          "url": "https://github.com/terryncew/openline-invention-prototypes",
+          "title": "Continuity Input Bridge and Self-Healing Servo Controller"
+        }
+      ]
+    },
+    {
+      "heading": "Mathematics, coherence and research",
+      "items": [
+        {
+          "name": "resource-bounded-recursive-emergence",
+          "url": "https://github.com/terryncew/resource-bounded-recursive-emergence",
+          "title": "Resource-Bounded Recursive Emergence"
+        },
+        {
+          "name": "terrynce-curve-emergence-tuner",
+          "url": "https://github.com/terryncew/terrynce-curve-emergence-tuner",
+          "title": "terrynce-curve-emergence-tuner"
+        },
+        {
+          "name": "dynamic-sentience-maps",
+          "url": "https://github.com/terryncew/dynamic-sentience-maps",
+          "title": "dynamic-sentience-maps"
+        },
+        {
+          "name": "openline-csm",
+          "url": "https://github.com/terryncew/openline-csm",
+          "title": "openline-csm"
+        },
+        {
+          "name": "openline-paper",
+          "url": "https://github.com/terryncew/openline-paper",
+          "title": "openline-paper"
+        },
+        {
+          "name": "openline-technical-notes",
+          "url": "https://github.com/terryncew/openline-technical-notes",
+          "title": "openline-technical-notes"
+        },
+        {
+          "name": "openline-reports",
+          "url": "https://github.com/terryncew/openline-reports",
+          "title": "openline-reports"
+        },
+        {
+          "name": "error-hunt",
+          "url": "https://github.com/terryncew/error-hunt",
+          "title": "error-hunt"
+        }
+      ]
+    },
+    {
+      "heading": "Agent authorization and evidence",
+      "items": [
+        {
+          "name": "openline-core",
+          "url": "https://github.com/terryncew/openline-core",
+          "title": "openline-core"
+        },
+        {
+          "name": "openline-wallet",
+          "url": "https://github.com/terryncew/openline-wallet",
+          "title": "openline-wallet"
+        },
+        {
+          "name": "openline-receipt-gate",
+          "url": "https://github.com/terryncew/openline-receipt-gate",
+          "title": "openline-receipt-gate"
+        },
+        {
+          "name": "openline-airlock",
+          "url": "https://github.com/terryncew/openline-airlock",
+          "title": "openline-airlock"
+        },
+        {
+          "name": "olp-wire-canon",
+          "url": "https://github.com/terryncew/olp-wire-canon",
+          "title": "olp-wire-canon"
+        },
+        {
+          "name": "openline-otel",
+          "url": "https://github.com/terryncew/openline-otel",
+          "title": "openline-otel"
+        },
+        {
+          "name": "openline-otel-js",
+          "url": "https://github.com/terryncew/openline-otel-js",
+          "title": "openline-otel-js"
+        },
+        {
+          "name": "openline-claim-graph",
+          "url": "https://github.com/terryncew/openline-claim-graph",
+          "title": "openline-claim-graph"
+        },
+        {
+          "name": "openline-proof-adapter",
+          "url": "https://github.com/terryncew/openline-proof-adapter",
+          "title": "openline-proof-adapter"
+        },
+        {
+          "name": "openline-evidence-interop",
+          "url": "https://github.com/terryncew/openline-evidence-interop",
+          "title": "openline-evidence-interop"
+        },
+        {
+          "name": "openline-exchange",
+          "url": "https://github.com/terryncew/openline-exchange",
+          "title": "openline-exchange"
+        },
+        {
+          "name": "openline-mesh-adapter",
+          "url": "https://github.com/terryncew/openline-mesh-adapter",
+          "title": "openline-mesh-adapter"
+        },
+        {
+          "name": "openline-lite",
+          "url": "https://github.com/terryncew/openline-lite",
+          "title": "openline-lite"
+        },
+        {
+          "name": "olp-standing-profile",
+          "url": "https://github.com/terryncew/olp-standing-profile",
+          "title": "olp-standing-profile"
+        },
+        {
+          "name": "mandate-ledger",
+          "url": "https://github.com/terryncew/mandate-ledger",
+          "title": "mandate-ledger"
+        },
+        {
+          "name": "ov-poc-standard",
+          "url": "https://github.com/terryncew/ov-poc-standard",
+          "title": "ov-poc-standard"
+        },
+        {
+          "name": "openline-kill-switch",
+          "url": "https://github.com/terryncew/openline-kill-switch",
+          "title": "openline-kill-switch"
+        },
+        {
+          "name": "denial-recall",
+          "url": "https://github.com/terryncew/denial-recall",
+          "title": "denial-recall"
+        }
+      ]
+    },
+    {
+      "heading": "Agent memory, continuity and evaluation",
+      "items": [
+        {
+          "name": "openline-agents",
+          "url": "https://github.com/terryncew/openline-agents",
+          "title": "openline-agents"
+        },
+        {
+          "name": "openline-agent-watchdog",
+          "url": "https://github.com/terryncew/openline-agent-watchdog",
+          "title": "openline-agent-watchdog"
+        },
+        {
+          "name": "openline-memory-quickstart",
+          "url": "https://github.com/terryncew/openline-memory-quickstart",
+          "title": "openline-memory-quickstart"
+        },
+        {
+          "name": "openline-verified-memory",
+          "url": "https://github.com/terryncew/openline-verified-memory",
+          "title": "openline-verified-memory"
+        },
+        {
+          "name": "openline-ace",
+          "url": "https://github.com/terryncew/openline-ace",
+          "title": "openline-ace"
+        },
+        {
+          "name": "openline-eval-airlock",
+          "url": "https://github.com/terryncew/openline-eval-airlock",
+          "title": "openline-eval-airlock"
+        },
+        {
+          "name": "openline-swarm-improvement-gate",
+          "url": "https://github.com/terryncew/openline-swarm-improvement-gate",
+          "title": "openline-swarm-improvement-gate"
+        },
+        {
+          "name": "openline-history-laundering-harness",
+          "url": "https://github.com/terryncew/openline-history-laundering-harness",
+          "title": "openline-history-laundering-harness"
+        },
+        {
+          "name": "agent-successor-benchmark",
+          "url": "https://github.com/terryncew/agent-successor-benchmark",
+          "title": "agent-successor-benchmark"
+        },
+        {
+          "name": "openline-audit-debt-harness",
+          "url": "https://github.com/terryncew/openline-audit-debt-harness",
+          "title": "openline-audit-debt-harness"
+        },
+        {
+          "name": "openline-half-life",
+          "url": "https://github.com/terryncew/openline-half-life",
+          "title": "openline-half-life"
+        },
+        {
+          "name": "openline-langgraph",
+          "url": "https://github.com/terryncew/openline-langgraph",
+          "title": "openline-langgraph"
+        },
+        {
+          "name": "openline-provider-sandbox",
+          "url": "https://github.com/terryncew/openline-provider-sandbox",
+          "title": "openline-provider-sandbox"
+        },
+        {
+          "name": "openline-rsi",
+          "url": "https://github.com/terryncew/openline-rsi",
+          "title": "openline-rsi"
+        },
+        {
+          "name": "openline-bureau",
+          "url": "https://github.com/terryncew/openline-bureau",
+          "title": "openline-bureau"
+        },
+        {
+          "name": "agent-authority-conformance-benchmark",
+          "url": "https://github.com/terryncew/agent-authority-conformance-benchmark",
+          "title": "agent-authority-conformance-benchmark"
+        },
+        {
+          "name": "openline-skills-lab",
+          "url": "https://github.com/terryncew/openline-skills-lab",
+          "title": "openline-skills-lab"
+        },
+        {
+          "name": "openline-handoff-state",
+          "url": "https://github.com/terryncew/openline-handoff-state",
+          "title": "openline-handoff-state"
+        },
+        {
+          "name": "openline-weight-space-repair",
+          "url": "https://github.com/terryncew/openline-weight-space-repair",
+          "title": "openline-weight-space-repair"
+        }
+      ]
+    }
+  ],
+  "additionalPublicResources": [
+    {
+      "title": "OpenLine Genie — public applications",
+      "url": "https://github.com/terryncew/openline-genie#2-included-applications-v120-rc3-seven-application-local-suite",
+      "items": [
+        "Energy Commons",
+        "Advocate + Case Packet",
+        "Capability Commons",
+        "Science",
+        "Civic",
+        "Neighborhood / ClearCovenant",
+        "Robotics Studio"
+      ]
+    },
+    {
+      "title": "Chip-package research",
+      "url": "https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/README.md"
+    },
+    {
+      "title": "Sir Terrynce's Almanac",
+      "url": "https://terrynce.substack.com"
+    }
   ]
 }
