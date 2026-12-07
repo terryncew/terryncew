@@ -1,6 +1,6 @@
 # Terrynce White — Research and publications
 
-Bibliography of existing public DOI-linked works. Updated December 6, 2026. Labels may be abbreviated; consult the DOI landing page for the official title, author, version, license and citation. Inclusion does not imply peer review. This is an initial inventory, not an exhaustive registry export.
+Index of existing public papers, research, prototypes, applications and software. Updated December 6, 2026. Labels may be abbreviated; consult the DOI landing page for the official title, author, version, license and citation. Inclusion does not imply peer review. This is an initial inventory, not an exhaustive registry export.
 
 | Year | Work | DOI |
 |---|---|---|
@@ -18,6 +18,98 @@ Bibliography of existing public DOI-linked works. Updated December 6, 2026. Labe
 
 Known concept DOIs (all versions, not additional works): [10.5281/zenodo.23219813](https://doi.org/10.5281/zenodo.23219813), [10.5281/zenodo.24517740](https://doi.org/10.5281/zenodo.24517740), [10.5281/zenodo.24884412](https://doi.org/10.5281/zenodo.24884412).
 
-[Machine-readable bibliography](research-index.json).
 
-**Index policy:** list only previously public bibliographic records. No unpublished manuscripts, private links, research workflows, new technical disclosures or cross-paper synthesis are included. Additions require confirmation of public availability. Existing publications and their licenses remain unchanged.
+## Public projects and research repositories (63)
+
+These are links to existing public materials, not additional DOI publications. See the individual repositories for status, evidence, licenses and limitations; experimental software and computational prototypes are not claims of physical validation.
+
+### Applications and living systems
+
+- [OpenLine Genie & Living Projects](https://github.com/terryncew/openline-genie)
+- [OpenLine Living Projects](https://github.com/terryncew/openline-living-projects)
+- [openline](https://github.com/terryncew/openline)
+- [OpenLine Connect](https://github.com/terryncew/openline-connect)
+- [OpenLine World](https://github.com/terryncew/openline-world)
+- [OpenLine Idea Layer](https://github.com/terryncew/openline-idea-layer)
+- [OpenLine Robot Academy](https://github.com/terryncew/openline-robot-academy)
+- [OpenLine Department of History](https://github.com/terryncew/openline-department-of-history)
+- [openline-canon-coach](https://github.com/terryncew/openline-canon-coach)
+- [openline-discovery-market](https://github.com/terryncew/openline-discovery-market)
+- [openline-vote-lab](https://github.com/terryncew/openline-vote-lab)
+
+### Energy, physical engineering and space
+
+- [OpenLine Energy — California Plug-In Solar Explorer](https://github.com/terryncew/openline-energy)
+- [OpenLine Energy Autopilot](https://github.com/terryncew/openline-energy-autopilot)
+- [OpenLine Living Energy](https://github.com/terryncew/openline-living-energy)
+- [OpenLine Sensors (Physical Witness)](https://github.com/terryncew/openline-physical-witness)
+- [Integrated Structural Thermal Management for Orbital Computing](https://github.com/terryncew/orbital-datacenter-001)
+- [Reusable Thermal-Structural Spines for Orbital Computing](https://github.com/terryncew/orbital-datacenter-002)
+- [Continuity Input Bridge and Self-Healing Servo Controller](https://github.com/terryncew/openline-invention-prototypes)
+
+### Mathematics, coherence and research
+
+- [Resource-Bounded Recursive Emergence](https://github.com/terryncew/resource-bounded-recursive-emergence)
+- [terrynce-curve-emergence-tuner](https://github.com/terryncew/terrynce-curve-emergence-tuner)
+- [dynamic-sentience-maps](https://github.com/terryncew/dynamic-sentience-maps)
+- [openline-csm](https://github.com/terryncew/openline-csm)
+- [openline-paper](https://github.com/terryncew/openline-paper)
+- [openline-technical-notes](https://github.com/terryncew/openline-technical-notes)
+- [openline-reports](https://github.com/terryncew/openline-reports)
+- [error-hunt](https://github.com/terryncew/error-hunt)
+
+### Agent authorization and evidence
+
+- [openline-core](https://github.com/terryncew/openline-core)
+- [openline-wallet](https://github.com/terryncew/openline-wallet)
+- [openline-receipt-gate](https://github.com/terryncew/openline-receipt-gate)
+- [openline-airlock](https://github.com/terryncew/openline-airlock)
+- [olp-wire-canon](https://github.com/terryncew/olp-wire-canon)
+- [openline-otel](https://github.com/terryncew/openline-otel)
+- [openline-otel-js](https://github.com/terryncew/openline-otel-js)
+- [openline-claim-graph](https://github.com/terryncew/openline-claim-graph)
+- [openline-proof-adapter](https://github.com/terryncew/openline-proof-adapter)
+- [openline-evidence-interop](https://github.com/terryncew/openline-evidence-interop)
+- [openline-exchange](https://github.com/terryncew/openline-exchange)
+- [openline-mesh-adapter](https://github.com/terryncew/openline-mesh-adapter)
+- [openline-lite](https://github.com/terryncew/openline-lite)
+- [olp-standing-profile](https://github.com/terryncew/olp-standing-profile)
+- [mandate-ledger](https://github.com/terryncew/mandate-ledger)
+- [ov-poc-standard](https://github.com/terryncew/ov-poc-standard)
+- [openline-kill-switch](https://github.com/terryncew/openline-kill-switch)
+- [denial-recall](https://github.com/terryncew/denial-recall)
+
+### Agent memory, continuity and evaluation
+
+- [openline-agents](https://github.com/terryncew/openline-agents)
+- [openline-agent-watchdog](https://github.com/terryncew/openline-agent-watchdog)
+- [openline-memory-quickstart](https://github.com/terryncew/openline-memory-quickstart)
+- [openline-verified-memory](https://github.com/terryncew/openline-verified-memory)
+- [openline-ace](https://github.com/terryncew/openline-ace)
+- [openline-eval-airlock](https://github.com/terryncew/openline-eval-airlock)
+- [openline-swarm-improvement-gate](https://github.com/terryncew/openline-swarm-improvement-gate)
+- [openline-history-laundering-harness](https://github.com/terryncew/openline-history-laundering-harness)
+- [agent-successor-benchmark](https://github.com/terryncew/agent-successor-benchmark)
+- [openline-audit-debt-harness](https://github.com/terryncew/openline-audit-debt-harness)
+- [openline-half-life](https://github.com/terryncew/openline-half-life)
+- [openline-langgraph](https://github.com/terryncew/openline-langgraph)
+- [openline-provider-sandbox](https://github.com/terryncew/openline-provider-sandbox)
+- [openline-rsi](https://github.com/terryncew/openline-rsi)
+- [openline-bureau](https://github.com/terryncew/openline-bureau)
+- [agent-authority-conformance-benchmark](https://github.com/terryncew/agent-authority-conformance-benchmark)
+- [openline-skills-lab](https://github.com/terryncew/openline-skills-lab)
+- [openline-handoff-state](https://github.com/terryncew/openline-handoff-state)
+- [openline-weight-space-repair](https://github.com/terryncew/openline-weight-space-repair)
+
+### Public applications and research within Genie
+
+- [Seven-application suite](https://github.com/terryncew/openline-genie): Energy Commons; Advocate + Case Packet; Capability Commons; Science; Civic; Neighborhood / ClearCovenant; Robotics Studio.
+- [Chip-package research](https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/README.md).
+
+### Published writing
+
+- [Sir Terrynce's Almanac](https://terrynce.substack.com)
+
+[Machine-readable research index](research-index.json).
+
+**Index policy:** list only previously public records and public project links. No unpublished manuscripts, private links, research workflows, new technical disclosures or cross-paper synthesis are included. Additions require confirmation of public availability. Existing publications and their licenses remain unchanged.
