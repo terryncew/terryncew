@@ -1,6 +1,6 @@
 # Terrynce White — Research and publications
 
-Index of existing public papers, research, prototypes, applications and software. Updated December 6, 2026. Labels may be abbreviated; consult the DOI landing page for the official title, author, version, license and citation. Inclusion does not imply peer review. This is an initial inventory, not an exhaustive registry export.
+Index of existing public papers, research, prototypes, applications and software. Updated December 7, 2026. Labels may be abbreviated; consult the DOI landing page for the official title, author, version, license and citation. Inclusion does not imply peer review. This is an initial inventory, not an exhaustive registry export.
 
 | Year | Work | DOI |
 |---|---|---|
@@ -18,6 +18,7 @@ Index of existing public papers, research, prototypes, applications and software
 | — | Title pending registry verification (author-supplied DOI) | [10.5281/zenodo.24917901](https://doi.org/10.5281/zenodo.24917901) |
 | 2026 | Paper 2 (title pending registry verification) | [10.5281/zenodo.24918583](https://doi.org/10.5281/zenodo.24918583) |
 | 2026 | Paper 3 (title pending registry verification) | [10.5281/zenodo.24918591](https://doi.org/10.5281/zenodo.24918591) |
+| 2026 | Alphabet-Sensitive Adaptive Cut Laws (v1.0.0) | [10.5281/zenodo.24920351](https://doi.org/10.5281/zenodo.24920351) |
 
 Known concept DOIs (all versions, not additional works): [10.5281/zenodo.23219813](https://doi.org/10.5281/zenodo.23219813), [10.5281/zenodo.24517740](https://doi.org/10.5281/zenodo.24517740), [10.5281/zenodo.24884412](https://doi.org/10.5281/zenodo.24884412).
 
