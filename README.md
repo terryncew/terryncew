@@ -6,7 +6,7 @@ OpenLine carries the owner's authority to the receiver and records the receiver'
 
 ## Research and publications
 
-**[Public research index (living bibliography)](RESEARCH.md)** — DOI links to existing public papers and reports.
+**[Public research index (living bibliography)](RESEARCH.md)** — Public papers, research, prototypes, applications and software.
 
 ## Start here
 
