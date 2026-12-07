@@ -15,8 +15,9 @@ Index of existing public papers, research, prototypes, applications and software
 | 2026 | Continuity Is the Capability | [10.5281/zenodo.24327242](https://doi.org/10.5281/zenodo.24327242) |
 | 2026 | A Robot Should Know When Its Bus Is Gone | [10.5281/zenodo.24327314](https://doi.org/10.5281/zenodo.24327314) |
 | 2026 | Resource-Bounded Recursive Emergence: Finite-Horizon Certification of Preparation-Dependent Transformations | [10.5281/zenodo.24884413](https://doi.org/10.5281/zenodo.24884413) |
-
 | — | Title pending registry verification (author-supplied DOI) | [10.5281/zenodo.24917901](https://doi.org/10.5281/zenodo.24917901) |
+| 2026 | Paper 2 (title pending registry verification) | [10.5281/zenodo.24918583](https://doi.org/10.5281/zenodo.24918583) |
+| 2026 | Paper 3 (title pending registry verification) | [10.5281/zenodo.24918591](https://doi.org/10.5281/zenodo.24918591) |
 
 Known concept DOIs (all versions, not additional works): [10.5281/zenodo.23219813](https://doi.org/10.5281/zenodo.23219813), [10.5281/zenodo.24517740](https://doi.org/10.5281/zenodo.24517740), [10.5281/zenodo.24884412](https://doi.org/10.5281/zenodo.24884412).
 
