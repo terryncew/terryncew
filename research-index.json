@@ -1,106 +1,73 @@
 {
   "author": "Terrynce White",
   "updated": "2026-12-06",
-  "scope": "Initial public discovery index; labels may be abbreviated; resolve each DOI for canonical citation metadata.",
+  "scope": "Public bibliographic records only; resolve DOIs for canonical citation metadata. Initial inventory, not exhaustive.",
   "works": [
     {
       "year": 2025,
       "label": "Coherence Dynamics v1.2",
       "doi": "10.5281/zenodo.17476985",
-      "url": "https://doi.org/10.5281/zenodo.17476985",
-      "area": "Coherence, feedback and drift",
-      "relatedRepository": "https://github.com/terryncew/COLE-Coherence-Layer-Engine-",
-      "note": "Public DOI cited in COLE and OpenLine Core; registry metadata not rechecked"
+      "url": "https://doi.org/10.5281/zenodo.17476985"
     },
     {
       "year": 2026,
       "label": "Receiver-Owned Authority for AI Agents: Portable Mandates, Receiver Enforcement, and Verifiable Receipts",
       "doi": "10.5281/zenodo.23219814",
-      "url": "https://doi.org/10.5281/zenodo.23219814",
-      "area": "AI authority and accountability",
-      "relatedRepository": "https://github.com/terryncew/openline-paper",
-      "note": "Paper I, v1.0"
+      "url": "https://doi.org/10.5281/zenodo.23219814"
     },
     {
       "year": 2026,
       "label": "Receiver-Side Authorization Failures in Cross-Boundary AI Agent Systems",
       "doi": "10.5281/zenodo.23358012",
-      "url": "https://doi.org/10.5281/zenodo.23358012",
-      "area": "AI authority and accountability",
-      "relatedRepository": "https://github.com/terryncew/openline-paper",
-      "note": "TR-001"
+      "url": "https://doi.org/10.5281/zenodo.23358012"
     },
     {
       "year": 2026,
       "label": "OpenLine Technical Lineage",
       "doi": "10.5281/zenodo.23406372",
-      "url": "https://doi.org/10.5281/zenodo.23406372",
-      "area": "AI authority and accountability",
-      "relatedRepository": null,
-      "note": "Short index label; full title at DOI"
+      "url": "https://doi.org/10.5281/zenodo.23406372"
     },
     {
       "year": 2026,
       "label": "How Do We Know the AI Actually Stopped? Consequence-Boundary Verification for Autonomous Systems",
       "doi": "10.5281/zenodo.24517741",
-      "url": "https://doi.org/10.5281/zenodo.24517741",
-      "area": "AI authority and accountability",
-      "relatedRepository": "https://github.com/terryncew/openline-paper",
-      "note": "CVP-2026-003"
+      "url": "https://doi.org/10.5281/zenodo.24517741"
     },
     {
       "year": 2026,
       "label": "The Comparator Is Part of the Discovery",
       "doi": "10.5281/zenodo.24324914",
-      "url": "https://doi.org/10.5281/zenodo.24324914",
-      "area": "Engineering and scientific evaluation",
-      "relatedRepository": null,
-      "note": "Short title; computational engineering methods"
+      "url": "https://doi.org/10.5281/zenodo.24324914"
     },
     {
       "year": 2026,
       "label": "When a Sensor Loses Its Oracle",
       "doi": "10.5281/zenodo.24324955",
-      "url": "https://doi.org/10.5281/zenodo.24324955",
-      "area": "Engineering and scientific evaluation",
-      "relatedRepository": "https://github.com/terryncew/openline-physical-witness",
-      "note": "Short title; modeled sensor qualification, not hardware validation"
+      "url": "https://doi.org/10.5281/zenodo.24324955"
     },
     {
       "year": 2026,
       "label": "Own Witness / Custody-Separated Claim Standing",
       "doi": "10.5281/zenodo.24325303",
-      "url": "https://doi.org/10.5281/zenodo.24325303",
-      "area": "Engineering and scientific evaluation",
-      "relatedRepository": null,
-      "note": "Short index label; R3, v2.0; scope at DOI"
+      "url": "https://doi.org/10.5281/zenodo.24325303"
     },
     {
       "year": 2026,
       "label": "Continuity Is the Capability",
       "doi": "10.5281/zenodo.24327242",
-      "url": "https://doi.org/10.5281/zenodo.24327242",
-      "area": "Engineering and scientific evaluation",
-      "relatedRepository": "https://github.com/terryncew/openline-invention-prototypes",
-      "note": "Short title; dry-run software prototype"
+      "url": "https://doi.org/10.5281/zenodo.24327242"
     },
     {
       "year": 2026,
       "label": "A Robot Should Know When Its Bus Is Gone",
       "doi": "10.5281/zenodo.24327314",
-      "url": "https://doi.org/10.5281/zenodo.24327314",
-      "area": "Engineering and scientific evaluation",
-      "relatedRepository": "https://github.com/terryncew/openline-invention-prototypes",
-      "note": "Short title; dry-run software prototype"
+      "url": "https://doi.org/10.5281/zenodo.24327314"
     },
     {
       "year": 2026,
       "label": "Resource-Bounded Recursive Emergence: Finite-Horizon Certification of Preparation-Dependent Transformations",
       "doi": "10.5281/zenodo.24884413",
-      "url": "https://doi.org/10.5281/zenodo.24884413",
-      "area": "Emergence and resource-bounded mathematics",
-      "relatedRepository": "https://github.com/terryncew/resource-bounded-recursive-emergence",
-      "note": "Preprint v1.0"
+      "url": "https://doi.org/10.5281/zenodo.24884413"
     }
   ],
   "conceptDois": [
