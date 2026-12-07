@@ -75,6 +75,20 @@
       "doi": "10.5281/zenodo.24917901",
       "url": "https://doi.org/10.5281/zenodo.24917901",
       "note": "DOI supplied by author; public record metadata not independently retrieved."
+    },
+    {
+      "year": 2026,
+      "label": "Paper 2 (title pending registry verification)",
+      "doi": "10.5281/zenodo.24918583",
+      "url": "https://doi.org/10.5281/zenodo.24918583",
+      "note": "Public status confirmed by author; registry metadata not independently retrieved."
+    },
+    {
+      "year": 2026,
+      "label": "Paper 3 (title pending registry verification)",
+      "doi": "10.5281/zenodo.24918591",
+      "url": "https://doi.org/10.5281/zenodo.24918591",
+      "note": "Public status confirmed by author; registry metadata not independently retrieved."
     }
   ],
   "conceptDois": [
