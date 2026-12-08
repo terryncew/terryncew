@@ -97,12 +97,39 @@
       "url": "https://doi.org/10.5281/zenodo.24920351",
       "version": "1.0.0",
       "citation": "White, Terrynce A. (2026). Alphabet-Sensitive Adaptive Cut Laws (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24920351"
+    },
+    {
+      "year": 2026,
+      "label": "Spectral Flexibility Inversion, Missing-Link Resolvents, and Causal Settlement in Lossy One-Hop Recourse Networks",
+      "doi": "10.5281/zenodo.24960314",
+      "url": "https://doi.org/10.5281/zenodo.24960314",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Spectral Flexibility Inversion, Missing-Link Resolvents, and Causal Settlement in Lossy One-Hop Recourse Networks (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24960314"
+    },
+    {
+      "year": 2026,
+      "label": "When Solving One Problem Finances Another: Causal-Settlement Gates, Regenerative Renewal Boundaries, and an Executable Falsifier for Compounding Claims",
+      "doi": "10.5281/zenodo.24960455",
+      "url": "https://doi.org/10.5281/zenodo.24960455",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). When Solving One Problem Finances Another: Causal-Settlement Gates, Regenerative Renewal Boundaries, and an Executable Falsifier for Compounding Claims (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24960455"
+    },
+    {
+      "year": 2026,
+      "label": "From Coherence Dynamics to Causal Settlement: Resource-Gated Thresholds, the Formal Disposition of the Terrynce Curve, and the Three Gates of Verifiable Capability",
+      "doi": "10.5281/zenodo.24960575",
+      "url": "https://doi.org/10.5281/zenodo.24960575",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). From Coherence Dynamics to Causal Settlement: Resource-Gated Thresholds, the Formal Disposition of the Terrynce Curve, and the Three Gates of Verifiable Capability (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24960575"
     }
   ],
   "conceptDois": [
     "10.5281/zenodo.23219813",
     "10.5281/zenodo.24517740",
-    "10.5281/zenodo.24884412"
+    "10.5281/zenodo.24884412",
+    "10.5281/zenodo.24960313",
+    "10.5281/zenodo.24960454",
+    "10.5281/zenodo.24960574"
   ],
   "publicProjects": [
     {
