@@ -2,8 +2,8 @@
 
 Independent research in mathematical physics, emergence, AI authority, scientific verification and applied systems.
 
-**20 DOI records · 63 public project repositories**  
-*Updated December 7, 2026*
+**21 DOI records · 63 public project repositories**  
+*Updated December 8, 2026*
 
 [Publications](#publications) · [Projects and repositories](#public-projects-and-repositories) · [Writing](#published-writing) · [Machine-readable index](research-index.json)
 
@@ -16,6 +16,10 @@ This living bibliography lists existing public work. It is not an exhaustive reg
 ### Quantum gravity and mathematical physics
 
 **Latest publications — December 2026**
+
+**Optimized Finite-Cutoff Spectral Ceilings: Matched-Weight Separation, the Exact Finite-n Optimizer, and the Finite-vs-Unbounded Cutoff Dichotomy**  
+White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
+DOI: [10.5281/zenodo.24968382](https://doi.org/10.5281/zenodo.24968382)
 
 **The Price of the Scar: Spectral Positivity and the Limits of Composite Gravity**  
 White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
