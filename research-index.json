@@ -145,6 +145,14 @@
       "url": "https://doi.org/10.5281/zenodo.24968382",
       "version": "1.0.0",
       "citation": "White, Terrynce A. (2026). Optimized Finite-Cutoff Spectral Ceilings: Matched-Weight Separation, the Exact Finite-n Optimizer, and the Finite-vs-Unbounded Cutoff Dichotomy (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24968382"
+    },
+    {
+      "year": 2026,
+      "label": "Sharp Bounds and Finite-Moment Reconstruction of the Einstein Coefficient in One-Loop Induced Gravity",
+      "doi": "10.5281/zenodo.24970983",
+      "url": "https://doi.org/10.5281/zenodo.24970983",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Sharp Bounds and Finite-Moment Reconstruction of the Einstein Coefficient in One-Loop Induced Gravity (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24970983"
     }
   ],
   "conceptDois": [
@@ -155,7 +163,9 @@
     "10.5281/zenodo.24960454",
     "10.5281/zenodo.24960574",
     "10.5281/zenodo.24963237",
-    "10.5281/zenodo.24963301"
+    "10.5281/zenodo.24963301",
+    "10.5281/zenodo.24968381",
+    "10.5281/zenodo.24970982"
   ],
   "publicProjects": [
     {
