@@ -121,6 +121,22 @@
       "url": "https://doi.org/10.5281/zenodo.24960575",
       "version": "1.0.0",
       "citation": "White, Terrynce A. (2026). From Coherence Dynamics to Causal Settlement: Resource-Gated Thresholds, the Formal Disposition of the Terrynce Curve, and the Three Gates of Verifiable Capability (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24960575"
+    },
+    {
+      "year": 2026,
+      "label": "The Price of the Scar: Spectral Positivity and the Limits of Composite Gravity",
+      "doi": "10.5281/zenodo.24963238",
+      "url": "https://doi.org/10.5281/zenodo.24963238",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). The Price of the Scar: Spectral Positivity and the Limits of Composite Gravity (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24963238"
+    },
+    {
+      "year": 2026,
+      "label": "Weak-Coupling Binding Obstructions for Emergent Spin-Two Modes in Background-Independent Quantum Matter",
+      "doi": "10.5281/zenodo.24963302",
+      "url": "https://doi.org/10.5281/zenodo.24963302",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Weak-Coupling Binding Obstructions for Emergent Spin-Two Modes in Background-Independent Quantum Matter (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24963302"
     }
   ],
   "conceptDois": [
@@ -129,7 +145,9 @@
     "10.5281/zenodo.24884412",
     "10.5281/zenodo.24960313",
     "10.5281/zenodo.24960454",
-    "10.5281/zenodo.24960574"
+    "10.5281/zenodo.24960574",
+    "10.5281/zenodo.24963237",
+    "10.5281/zenodo.24963301"
   ],
   "publicProjects": [
     {
