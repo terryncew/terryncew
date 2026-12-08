@@ -1,6 +1,6 @@
 {
   "author": "Terrynce White",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "scope": "Existing public bibliographic records and public repository links only; resolve DOIs for canonical citation metadata. Initial inventory, not exhaustive.",
   "works": [
     {
@@ -137,6 +137,14 @@
       "url": "https://doi.org/10.5281/zenodo.24963302",
       "version": "1.0.0",
       "citation": "White, Terrynce A. (2026). Weak-Coupling Binding Obstructions for Emergent Spin-Two Modes in Background-Independent Quantum Matter (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24963302"
+    },
+    {
+      "year": 2026,
+      "label": "Optimized Finite-Cutoff Spectral Ceilings: Matched-Weight Separation, the Exact Finite-n Optimizer, and the Finite-vs-Unbounded Cutoff Dichotomy",
+      "doi": "10.5281/zenodo.24968382",
+      "url": "https://doi.org/10.5281/zenodo.24968382",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Optimized Finite-Cutoff Spectral Ceilings: Matched-Weight Separation, the Exact Finite-n Optimizer, and the Finite-vs-Unbounded Cutoff Dichotomy (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24968382"
     }
   ],
   "conceptDois": [
