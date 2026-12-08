@@ -19,6 +19,9 @@ Index of existing public papers, research, prototypes, applications and software
 | 2026 | Paper 2 (title pending registry verification) | [10.5281/zenodo.24918583](https://doi.org/10.5281/zenodo.24918583) |
 | 2026 | Paper 3 (title pending registry verification) | [10.5281/zenodo.24918591](https://doi.org/10.5281/zenodo.24918591) |
 | 2026 | Alphabet-Sensitive Adaptive Cut Laws (v1.0.0) | [10.5281/zenodo.24920351](https://doi.org/10.5281/zenodo.24920351) |
+| 2026 | Spectral Flexibility Inversion, Missing-Link Resolvents, and Causal Settlement in Lossy One-Hop Recourse Networks | [10.5281/zenodo.24960314](https://doi.org/10.5281/zenodo.24960314) |
+| 2026 | When Solving One Problem Finances Another: Causal-Settlement Gates, Regenerative Renewal Boundaries, and an Executable Falsifier for Compounding Claims | [10.5281/zenodo.24960455](https://doi.org/10.5281/zenodo.24960455) |
+| 2026 | From Coherence Dynamics to Causal Settlement: Resource-Gated Thresholds, the Formal Disposition of the Terrynce Curve, and the Three Gates of Verifiable Capability | [10.5281/zenodo.24960575](https://doi.org/10.5281/zenodo.24960575) |
 
 Known concept DOIs (all versions, not additional works): [10.5281/zenodo.23219813](https://doi.org/10.5281/zenodo.23219813), [10.5281/zenodo.24517740](https://doi.org/10.5281/zenodo.24517740), [10.5281/zenodo.24884412](https://doi.org/10.5281/zenodo.24884412).
 
