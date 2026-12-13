@@ -2,8 +2,8 @@
 
 Independent research in mathematical physics, emergence, AI authority, scientific verification and applied systems.
 
-**22 DOI records · 63 public project repositories**  
-*Updated December 8, 2026*
+**23 DOI records · 63 public project repositories**  
+*Updated December 13, 2026*
 
 [Publications](#publications) · [Projects and repositories](#public-projects-and-repositories) · [Writing](#published-writing) · [Machine-readable index](research-index.json)
 
@@ -16,6 +16,10 @@ This living bibliography lists existing public work. It is not an exhaustive reg
 ### Quantum gravity and mathematical physics
 
 **Latest publications — December 2026**
+
+**Spectral gaps of block projection covariances without a balance assumption**  
+White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
+DOI: [10.5281/zenodo.25151331](https://doi.org/10.5281/zenodo.25151331)
 
 **Sharp Bounds and Finite-Moment Reconstruction of the Einstein Coefficient in One-Loop Induced Gravity**  
 White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
