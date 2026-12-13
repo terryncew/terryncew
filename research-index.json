@@ -161,6 +161,14 @@
    "url": "https://doi.org/10.5281/zenodo.25151331",
    "version": "1.0.0",
    "citation": "White, Terrynce A. (2026). Spectral gaps of block projection covariances without a balance assumption (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25151331"
+  },
+  {
+   "year": 2026,
+   "label": "Minimax Relative Entropy for Fixed-Cardinality Sampling: Equality and Combinatorial Designs",
+   "doi": "10.5281/zenodo.25152570",
+   "url": "https://doi.org/10.5281/zenodo.25152570",
+   "version": "1.0.0",
+   "citation": "White, Terrynce A. (2026). Minimax Relative Entropy for Fixed-Cardinality Sampling: Equality and Combinatorial Designs (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25152570"
   }
  ],
  "conceptDois": [
@@ -174,7 +182,8 @@
   "10.5281/zenodo.24963301",
   "10.5281/zenodo.24968381",
   "10.5281/zenodo.24970982",
-  "10.5281/zenodo.25151330"
+  "10.5281/zenodo.25151330",
+  "10.5281/zenodo.25152569"
  ],
  "publicProjects": [
   {
