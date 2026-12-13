@@ -13,7 +13,7 @@ This living bibliography lists existing public work. It is not an exhaustive reg
 
 ## Publications
 
-### Quantum gravity and mathematical physics
+### Mathematics, emergence and resource-bounded systems
 
 **Latest publications — December 2026**
 
@@ -24,6 +24,15 @@ DOI: [10.5281/zenodo.25152570](https://doi.org/10.5281/zenodo.25152570)
 **Spectral gaps of block projection covariances without a balance assumption**  
 White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
 DOI: [10.5281/zenodo.25151331](https://doi.org/10.5281/zenodo.25151331)
+
+- **From Coherence Dynamics to Causal Settlement: Resource-Gated Thresholds, the Formal Disposition of the Terrynce Curve, and the Three Gates of Verifiable Capability** (2026, v1.0.0) — [DOI](https://doi.org/10.5281/zenodo.24960575)
+- **When Solving One Problem Finances Another: Causal-Settlement Gates, Regenerative Renewal Boundaries, and an Executable Falsifier for Compounding Claims** (2026, v1.0.0) — [DOI](https://doi.org/10.5281/zenodo.24960455)
+- **Spectral Flexibility Inversion, Missing-Link Resolvents, and Causal Settlement in Lossy One-Hop Recourse Networks** (2026, v1.0.0) — [DOI](https://doi.org/10.5281/zenodo.24960314)
+- **Alphabet-Sensitive Adaptive Cut Laws** (2026, v1.0.0) — [DOI](https://doi.org/10.5281/zenodo.24920351)
+- **Resource-Bounded Recursive Emergence: Finite-Horizon Certification of Preparation-Dependent Transformations** (2026) — [DOI](https://doi.org/10.5281/zenodo.24884413)
+- **Coherence Dynamics v1.2** (2025) — [DOI](https://doi.org/10.5281/zenodo.17476985)
+
+### Quantum gravity and mathematical physics
 
 **Sharp Bounds and Finite-Moment Reconstruction of the Einstein Coefficient in One-Loop Induced Gravity**  
 White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
@@ -40,15 +49,6 @@ DOI: [10.5281/zenodo.24963238](https://doi.org/10.5281/zenodo.24963238)
 **Weak-Coupling Binding Obstructions for Emergent Spin-Two Modes in Background-Independent Quantum Matter**  
 White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
 DOI: [10.5281/zenodo.24963302](https://doi.org/10.5281/zenodo.24963302)
-
-### Mathematics, emergence and resource-bounded systems
-
-- **From Coherence Dynamics to Causal Settlement: Resource-Gated Thresholds, the Formal Disposition of the Terrynce Curve, and the Three Gates of Verifiable Capability** (2026, v1.0.0) — [DOI](https://doi.org/10.5281/zenodo.24960575)
-- **When Solving One Problem Finances Another: Causal-Settlement Gates, Regenerative Renewal Boundaries, and an Executable Falsifier for Compounding Claims** (2026, v1.0.0) — [DOI](https://doi.org/10.5281/zenodo.24960455)
-- **Spectral Flexibility Inversion, Missing-Link Resolvents, and Causal Settlement in Lossy One-Hop Recourse Networks** (2026, v1.0.0) — [DOI](https://doi.org/10.5281/zenodo.24960314)
-- **Alphabet-Sensitive Adaptive Cut Laws** (2026, v1.0.0) — [DOI](https://doi.org/10.5281/zenodo.24920351)
-- **Resource-Bounded Recursive Emergence: Finite-Horizon Certification of Preparation-Dependent Transformations** (2026) — [DOI](https://doi.org/10.5281/zenodo.24884413)
-- **Coherence Dynamics v1.2** (2025) — [DOI](https://doi.org/10.5281/zenodo.17476985)
 
 ### AI authority, evidence and continuity
 
