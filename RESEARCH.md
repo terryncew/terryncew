@@ -2,7 +2,7 @@
 
 Independent research in mathematical physics, emergence, AI authority, scientific verification and applied systems.
 
-**27 DOI records · 63 public project repositories**  
+**28 DOI records · 63 public project repositories**  
 *Updated December 15, 2026*
 
 [Publications](#publications) · [Projects and repositories](#public-projects-and-repositories) · [Writing](#published-writing) · [Machine-readable index](research-index.json)
@@ -16,6 +16,10 @@ This living bibliography lists existing public work. It is not an exhaustive reg
 ### Mathematics, emergence and resource-bounded systems
 
 **Latest publications — December 2026**
+
+**Sharp Coincidence Ambiguity under Marginal–Sum Reduction: Exact Moment-Repair Thresholds and Related Finite Quantum Clock Bounds**  
+White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
+DOI: [10.5281/zenodo.25253944](https://doi.org/10.5281/zenodo.25253944)
 
 **Universal Upgrade Certification in Stationary Mixing Markov Systems: A complexity separation for reusable behavioral guarantees**  
 White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
@@ -104,6 +108,8 @@ These identifiers refer to version families, not additional publications.
 - [10.5281/zenodo.25152569](https://doi.org/10.5281/zenodo.25152569)
 - [10.5281/zenodo.25246086](https://doi.org/10.5281/zenodo.25246086)
 - [10.5281/zenodo.25250498](https://doi.org/10.5281/zenodo.25250498)
+- [10.5281/zenodo.25252331](https://doi.org/10.5281/zenodo.25252331)
+- [10.5281/zenodo.25253943](https://doi.org/10.5281/zenodo.25253943)
 
 </details>
 
