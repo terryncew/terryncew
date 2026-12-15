@@ -2,8 +2,8 @@
 
 Independent research in mathematical physics, emergence, AI authority, scientific verification and applied systems.
 
-**24 DOI records · 63 public project repositories**  
-*Updated December 13, 2026*
+**25 DOI records · 63 public project repositories**  
+*Updated December 15, 2026*
 
 [Publications](#publications) · [Projects and repositories](#public-projects-and-repositories) · [Writing](#published-writing) · [Machine-readable index](research-index.json)
 
@@ -16,6 +16,10 @@ This living bibliography lists existing public work. It is not an exhaustive reg
 ### Mathematics, emergence and resource-bounded systems
 
 **Latest publications — December 2026**
+
+**Limits of Observability in Strongly Connected Determinantal Systems: Spectral gaps, hidden cycles, and precision barriers**  
+White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
+DOI: [10.5281/zenodo.25246087](https://doi.org/10.5281/zenodo.25246087)
 
 **Minimax Relative Entropy for Fixed-Cardinality Sampling: Equality and Combinatorial Designs**  
 White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
@@ -86,6 +90,7 @@ These identifiers refer to version families, not additional publications.
 - [10.5281/zenodo.24960574](https://doi.org/10.5281/zenodo.24960574)
 - [10.5281/zenodo.24963237](https://doi.org/10.5281/zenodo.24963237)
 - [10.5281/zenodo.24963301](https://doi.org/10.5281/zenodo.24963301)
+- [10.5281/zenodo.25246086](https://doi.org/10.5281/zenodo.25246086)
 
 </details>
 
