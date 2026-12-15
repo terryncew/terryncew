@@ -185,6 +185,14 @@
    "url": "https://doi.org/10.5281/zenodo.25250499",
    "version": "1.0.0",
    "citation": "White, Terrynce A. (2026). The Mathematics of Bias: Evidence Retention, Correction Delay, and Compounding Harm (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25250499"
+  },
+  {
+   "year": 2026,
+   "label": "Universal Upgrade Certification in Stationary Mixing Markov Systems: A complexity separation for reusable behavioral guarantees",
+   "doi": "10.5281/zenodo.25252332",
+   "url": "https://doi.org/10.5281/zenodo.25252332",
+   "version": "1.0.0",
+   "citation": "White, Terrynce A. (2026). Universal Upgrade Certification in Stationary Mixing Markov Systems: A complexity separation for reusable behavioral guarantees (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25252332"
   }
  ],
  "conceptDois": [
@@ -201,7 +209,8 @@
   "10.5281/zenodo.25151330",
   "10.5281/zenodo.25152569",
   "10.5281/zenodo.25246086",
-  "10.5281/zenodo.25250498"
+  "10.5281/zenodo.25250498",
+  "10.5281/zenodo.25252331"
  ],
  "publicProjects": [
   {
