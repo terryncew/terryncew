@@ -2,7 +2,7 @@
 
 Independent research in mathematical physics, emergence, AI authority, scientific verification and applied systems.
 
-**25 DOI records · 63 public project repositories**  
+**26 DOI records · 63 public project repositories**  
 *Updated December 15, 2026*
 
 [Publications](#publications) · [Projects and repositories](#public-projects-and-repositories) · [Writing](#published-writing) · [Machine-readable index](research-index.json)
@@ -16,6 +16,10 @@ This living bibliography lists existing public work. It is not an exhaustive reg
 ### Mathematics, emergence and resource-bounded systems
 
 **Latest publications — December 2026**
+
+**The Mathematics of Bias: Evidence Retention, Correction Delay, and Compounding Harm**  
+White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
+DOI: [10.5281/zenodo.25250499](https://doi.org/10.5281/zenodo.25250499)
 
 **Limits of Observability in Strongly Connected Determinantal Systems: Spectral gaps, hidden cycles, and precision barriers**  
 White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
@@ -95,6 +99,7 @@ These identifiers refer to version families, not additional publications.
 - [10.5281/zenodo.25151330](https://doi.org/10.5281/zenodo.25151330)
 - [10.5281/zenodo.25152569](https://doi.org/10.5281/zenodo.25152569)
 - [10.5281/zenodo.25246086](https://doi.org/10.5281/zenodo.25246086)
+- [10.5281/zenodo.25250498](https://doi.org/10.5281/zenodo.25250498)
 
 </details>
 
