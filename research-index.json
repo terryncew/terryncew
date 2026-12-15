@@ -177,6 +177,14 @@
    "url": "https://doi.org/10.5281/zenodo.25246087",
    "version": "1.0.0",
    "citation": "White, Terrynce A. (2026). Limits of Observability in Strongly Connected Determinantal Systems: Spectral gaps, hidden cycles, and precision barriers (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25246087"
+  },
+  {
+   "year": 2026,
+   "label": "The Mathematics of Bias: Evidence Retention, Correction Delay, and Compounding Harm",
+   "doi": "10.5281/zenodo.25250499",
+   "url": "https://doi.org/10.5281/zenodo.25250499",
+   "version": "1.0.0",
+   "citation": "White, Terrynce A. (2026). The Mathematics of Bias: Evidence Retention, Correction Delay, and Compounding Harm (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25250499"
   }
  ],
  "conceptDois": [
@@ -192,7 +200,8 @@
   "10.5281/zenodo.24970982",
   "10.5281/zenodo.25151330",
   "10.5281/zenodo.25152569",
-  "10.5281/zenodo.25246086"
+  "10.5281/zenodo.25246086",
+  "10.5281/zenodo.25250498"
  ],
  "publicProjects": [
   {
