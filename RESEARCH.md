@@ -2,7 +2,7 @@
 
 Independent research in mathematical physics, emergence, AI authority, scientific verification and applied systems.
 
-**26 DOI records · 63 public project repositories**  
+**27 DOI records · 63 public project repositories**  
 *Updated December 15, 2026*
 
 [Publications](#publications) · [Projects and repositories](#public-projects-and-repositories) · [Writing](#published-writing) · [Machine-readable index](research-index.json)
@@ -16,6 +16,10 @@ This living bibliography lists existing public work. It is not an exhaustive reg
 ### Mathematics, emergence and resource-bounded systems
 
 **Latest publications — December 2026**
+
+**Universal Upgrade Certification in Stationary Mixing Markov Systems: A complexity separation for reusable behavioral guarantees**  
+White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
+DOI: [10.5281/zenodo.25252332](https://doi.org/10.5281/zenodo.25252332)
 
 **The Mathematics of Bias: Evidence Retention, Correction Delay, and Compounding Harm**  
 White, Terrynce A. (2026). Version 1.0.0. Zenodo.  
