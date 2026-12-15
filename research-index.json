@@ -1,6 +1,6 @@
 {
  "author": "Terrynce White",
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "scope": "Existing public bibliographic records and public repository links only; resolve DOIs for canonical citation metadata. Initial inventory, not exhaustive.",
  "works": [
   {
@@ -169,6 +169,14 @@
    "url": "https://doi.org/10.5281/zenodo.25152570",
    "version": "1.0.0",
    "citation": "White, Terrynce A. (2026). Minimax Relative Entropy for Fixed-Cardinality Sampling: Equality and Combinatorial Designs (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25152570"
+  },
+  {
+   "year": 2026,
+   "label": "Limits of Observability in Strongly Connected Determinantal Systems: Spectral gaps, hidden cycles, and precision barriers",
+   "doi": "10.5281/zenodo.25246087",
+   "url": "https://doi.org/10.5281/zenodo.25246087",
+   "version": "1.0.0",
+   "citation": "White, Terrynce A. (2026). Limits of Observability in Strongly Connected Determinantal Systems: Spectral gaps, hidden cycles, and precision barriers (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25246087"
   }
  ],
  "conceptDois": [
@@ -183,7 +191,8 @@
   "10.5281/zenodo.24968381",
   "10.5281/zenodo.24970982",
   "10.5281/zenodo.25151330",
-  "10.5281/zenodo.25152569"
+  "10.5281/zenodo.25152569",
+  "10.5281/zenodo.25246086"
  ],
  "publicProjects": [
   {
