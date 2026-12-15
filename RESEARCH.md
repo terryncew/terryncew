@@ -90,6 +90,10 @@ These identifiers refer to version families, not additional publications.
 - [10.5281/zenodo.24960574](https://doi.org/10.5281/zenodo.24960574)
 - [10.5281/zenodo.24963237](https://doi.org/10.5281/zenodo.24963237)
 - [10.5281/zenodo.24963301](https://doi.org/10.5281/zenodo.24963301)
+- [10.5281/zenodo.24968381](https://doi.org/10.5281/zenodo.24968381)
+- [10.5281/zenodo.24970982](https://doi.org/10.5281/zenodo.24970982)
+- [10.5281/zenodo.25151330](https://doi.org/10.5281/zenodo.25151330)
+- [10.5281/zenodo.25152569](https://doi.org/10.5281/zenodo.25152569)
 - [10.5281/zenodo.25246086](https://doi.org/10.5281/zenodo.25246086)
 
 </details>
