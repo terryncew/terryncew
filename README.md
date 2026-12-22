@@ -1,8 +1,10 @@
 # Terrynce White
 
-Receiver-owned authorization: the system receiving an agent's request decides what the agent may do, not the agent's vendor.
+**Change the AI. Keep the work.**
 
-OpenLine carries the owner's authority to the receiver and records the receiver's decision with signed receipts.
+OpenLine is an open-source ecosystem for building with interchangeable AI while retaining ownership of work, evidence and delegated authority. Its public tools let people run local applications, preserve accepted project checkpoints, exchange independently checkable research artifacts, and put consequential agent actions under the receiving system's control.
+
+Receiver-owned authorization: the system receiving an agent's request decides what the agent may do, not the agent's vendor. OpenLine carries the owner's authority to the receiver and records the receiver's decision with signed receipts.
 
 ## Research and publications
 
@@ -10,7 +12,16 @@ OpenLine carries the owner's authority to the receiver and records the receiver'
 
 ## Start here
 
-**[openline-wallet](https://github.com/terryncew/openline-wallet)** — portable authority wallet: mandates, revocations, verified history across model and provider change.
+- **[Genie](https://github.com/terryncew/openline-genie)** — seven local applications and a custom app builder.
+- **[Living Projects](https://github.com/terryncew/openline-living-projects)** — preserve accepted work and continue after replacing a worker.
+- **[Independent Frontier Stack](https://github.com/terryncew/openline-independent-frontier-stack)** — signed research exchange and receiver-side verification.
+- **[World](https://github.com/terryncew/openline-world)** — collaborative research and agent work in a local developer preview.
+- **[Connect](https://github.com/terryncew/openline-connect)** — receiver-owned execution and verifiable local outcomes.
+- **[Bureau](https://github.com/terryncew/openline-bureau)** — inspectable consequence and evidence records.
+- **[Exchange](https://github.com/terryncew/openline-exchange)** — receipt listings with explicit rights and off-platform purchase requests.
+- **[Wallet](https://github.com/terryncew/openline-wallet)** — portable mandates, revocations and verified authority history.
+
+These are distinct public tools and reference implementations, not a claim of a fully integrated, production-qualified service. Each repository documents its own evidence, scope and limits.
 
 ## The stack
 
