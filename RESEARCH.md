@@ -2,12 +2,25 @@
 
 Independent research in mathematical physics, emergence, AI authority, scientific verification and applied systems.
 
-**28 DOI records · 63 public project repositories**  
-*Updated December 15, 2026*
+**28 DOI records · 64 public project repositories**  
+*Updated December 22, 2026*
 
 [Publications](#publications) · [Projects and repositories](#public-projects-and-repositories) · [Writing](#published-writing) · [Machine-readable index](research-index.json)
 
 This living bibliography lists existing public work. It is not an exhaustive registry export. DOI landing pages provide canonical citation metadata, versions and licenses. Inclusion does not imply peer review.
+
+---
+
+## Selected reproducible research
+
+These are examples of what the public artifacts establish, with a direct route to the underlying calculation or evidence.
+
+- **[Integrated chip-package investigation](https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/README.md)** — models a single metal structure for cooling, power delivery, signals and support; the [matched comparison](https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/REPRODUCE.md#stage-1--tournament-ablation) finds nearly equal modeled five-year compute per dollar (+0.332%). The computational study and feasibility audit identify a narrower design direction; no hardware validation is claimed.
+- **[Orbital computing, study 001](https://github.com/terryncew/orbital-datacenter-001)** and **[study 002](https://github.com/terryncew/orbital-datacenter-002)** — twelve- and sixteen-architecture computational comparisons identify a candidate integrated thermal panel and reusable orbital infrastructure. The latter reduces modeled lifecycle cost by 36.7% against its orbital reference at 4 MW and $500/kg launch. General-purpose orbital AI remains more expensive than the modeled terrestrial reference; no physical prototype has been tested.
+- **[Audited Conjecture Engine](https://github.com/terryncew/openline-ace#verify-the-u23-finite-certificate)** — a runnable finite greedy-prefix certificate verifies 400,000 Ulam terms with zero count mismatches. It is not a proof of the infinite hidden-clock conjecture.
+- **[Audit Debt Harness](https://github.com/terryncew/openline-audit-debt-harness)** — 648 matched synthetic workflows show how to measure evidence inspection cost. Against the declared unsigned comparator, identical decision counts accompanied 31.1% fewer inspected bytes and 51.8% fewer inspected lexical tokens (medians). Evidence-object reads did not decrease; the result does not establish savings against every alternative or human review costs.
+- **[History Laundering Harness](https://github.com/terryncew/openline-history-laundering-harness/blob/main/RUN_REPORT.json)** — a seeded simulation separates a documented failure's recurrence path from its causal explanation and tests whether overlapping witnesses estimate hidden violations. The frozen report records both experiments and their scope; it is not empirical evidence of institutional behavior.
+- **[Receiver-owned authority and continuity](https://github.com/terryncew/openline-wallet/blob/main/PLATFORM_EXIT_LIVE_001.md)** — the controlled local Claude Code-to-Codex CLI handoff records protected effects, revocation and successor authority through one receiver. The result does not establish arbitrary cross-provider credentials or production deployment.
 
 ---
 
@@ -117,12 +130,13 @@ These identifiers refer to version families, not additional publications.
 
 ## Public projects and repositories
 
-The 63 repository links below are existing public materials, separate from the DOI bibliography. See the individual repositories for status, evidence, licenses and limitations; experimental software and computational prototypes are not claims of physical validation.
+The 64 repository links below are existing public materials, separate from the DOI bibliography. See the individual repositories for status, evidence, licenses and limitations; experimental software and computational prototypes are not claims of physical validation.
 
 ### Applications and living systems
 
 - [OpenLine Genie & Living Projects](https://github.com/terryncew/openline-genie)
 - [OpenLine Living Projects](https://github.com/terryncew/openline-living-projects)
+- [OpenLine Independent Frontier Stack](https://github.com/terryncew/openline-independent-frontier-stack)
 - [openline](https://github.com/terryncew/openline)
 - [OpenLine Connect](https://github.com/terryncew/openline-connect)
 - [OpenLine World](https://github.com/terryncew/openline-world)

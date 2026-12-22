@@ -1,594 +1,607 @@
 {
- "author": "Terrynce White",
- "updated": "2026-12-15",
- "scope": "Existing public bibliographic records and public repository links only; resolve DOIs for canonical citation metadata. Initial inventory, not exhaustive.",
- "works": [
-  {
-   "year": 2025,
-   "label": "Coherence Dynamics v1.2",
-   "doi": "10.5281/zenodo.17476985",
-   "url": "https://doi.org/10.5281/zenodo.17476985"
-  },
-  {
-   "year": 2026,
-   "label": "Receiver-Owned Authority for AI Agents: Portable Mandates, Receiver Enforcement, and Verifiable Receipts",
-   "doi": "10.5281/zenodo.23219814",
-   "url": "https://doi.org/10.5281/zenodo.23219814"
-  },
-  {
-   "year": 2026,
-   "label": "Receiver-Side Authorization Failures in Cross-Boundary AI Agent Systems",
-   "doi": "10.5281/zenodo.23358012",
-   "url": "https://doi.org/10.5281/zenodo.23358012"
-  },
-  {
-   "year": 2026,
-   "label": "OpenLine Technical Lineage",
-   "doi": "10.5281/zenodo.23406372",
-   "url": "https://doi.org/10.5281/zenodo.23406372"
-  },
-  {
-   "year": 2026,
-   "label": "How Do We Know the AI Actually Stopped? Consequence-Boundary Verification for Autonomous Systems",
-   "doi": "10.5281/zenodo.24517741",
-   "url": "https://doi.org/10.5281/zenodo.24517741"
-  },
-  {
-   "year": 2026,
-   "label": "The Comparator Is Part of the Discovery",
-   "doi": "10.5281/zenodo.24324914",
-   "url": "https://doi.org/10.5281/zenodo.24324914"
-  },
-  {
-   "year": 2026,
-   "label": "When a Sensor Loses Its Oracle",
-   "doi": "10.5281/zenodo.24324955",
-   "url": "https://doi.org/10.5281/zenodo.24324955"
-  },
-  {
-   "year": 2026,
-   "label": "Own Witness / Custody-Separated Claim Standing",
-   "doi": "10.5281/zenodo.24325303",
-   "url": "https://doi.org/10.5281/zenodo.24325303"
-  },
-  {
-   "year": 2026,
-   "label": "Continuity Is the Capability",
-   "doi": "10.5281/zenodo.24327242",
-   "url": "https://doi.org/10.5281/zenodo.24327242"
-  },
-  {
-   "year": 2026,
-   "label": "A Robot Should Know When Its Bus Is Gone",
-   "doi": "10.5281/zenodo.24327314",
-   "url": "https://doi.org/10.5281/zenodo.24327314"
-  },
-  {
-   "year": 2026,
-   "label": "Resource-Bounded Recursive Emergence: Finite-Horizon Certification of Preparation-Dependent Transformations",
-   "doi": "10.5281/zenodo.24884413",
-   "url": "https://doi.org/10.5281/zenodo.24884413"
-  },
-  {
-   "year": null,
-   "label": "Title pending registry verification",
-   "doi": "10.5281/zenodo.24917901",
-   "url": "https://doi.org/10.5281/zenodo.24917901",
-   "note": "DOI supplied by author; public record metadata not independently retrieved."
-  },
-  {
-   "year": 2026,
-   "label": "Paper 2 (title pending registry verification)",
-   "doi": "10.5281/zenodo.24918583",
-   "url": "https://doi.org/10.5281/zenodo.24918583",
-   "note": "Public status confirmed by author; registry metadata not independently retrieved."
-  },
-  {
-   "year": 2026,
-   "label": "Paper 3 (title pending registry verification)",
-   "doi": "10.5281/zenodo.24918591",
-   "url": "https://doi.org/10.5281/zenodo.24918591",
-   "note": "Public status confirmed by author; registry metadata not independently retrieved."
-  },
-  {
-   "year": 2026,
-   "label": "Alphabet-Sensitive Adaptive Cut Laws",
-   "doi": "10.5281/zenodo.24920351",
-   "url": "https://doi.org/10.5281/zenodo.24920351",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). Alphabet-Sensitive Adaptive Cut Laws (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24920351"
-  },
-  {
-   "year": 2026,
-   "label": "Spectral Flexibility Inversion, Missing-Link Resolvents, and Causal Settlement in Lossy One-Hop Recourse Networks",
-   "doi": "10.5281/zenodo.24960314",
-   "url": "https://doi.org/10.5281/zenodo.24960314",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). Spectral Flexibility Inversion, Missing-Link Resolvents, and Causal Settlement in Lossy One-Hop Recourse Networks (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24960314"
-  },
-  {
-   "year": 2026,
-   "label": "When Solving One Problem Finances Another: Causal-Settlement Gates, Regenerative Renewal Boundaries, and an Executable Falsifier for Compounding Claims",
-   "doi": "10.5281/zenodo.24960455",
-   "url": "https://doi.org/10.5281/zenodo.24960455",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). When Solving One Problem Finances Another: Causal-Settlement Gates, Regenerative Renewal Boundaries, and an Executable Falsifier for Compounding Claims (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24960455"
-  },
-  {
-   "year": 2026,
-   "label": "From Coherence Dynamics to Causal Settlement: Resource-Gated Thresholds, the Formal Disposition of the Terrynce Curve, and the Three Gates of Verifiable Capability",
-   "doi": "10.5281/zenodo.24960575",
-   "url": "https://doi.org/10.5281/zenodo.24960575",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). From Coherence Dynamics to Causal Settlement: Resource-Gated Thresholds, the Formal Disposition of the Terrynce Curve, and the Three Gates of Verifiable Capability (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24960575"
-  },
-  {
-   "year": 2026,
-   "label": "The Price of the Scar: Spectral Positivity and the Limits of Composite Gravity",
-   "doi": "10.5281/zenodo.24963238",
-   "url": "https://doi.org/10.5281/zenodo.24963238",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). The Price of the Scar: Spectral Positivity and the Limits of Composite Gravity (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24963238"
-  },
-  {
-   "year": 2026,
-   "label": "Weak-Coupling Binding Obstructions for Emergent Spin-Two Modes in Background-Independent Quantum Matter",
-   "doi": "10.5281/zenodo.24963302",
-   "url": "https://doi.org/10.5281/zenodo.24963302",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). Weak-Coupling Binding Obstructions for Emergent Spin-Two Modes in Background-Independent Quantum Matter (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24963302"
-  },
-  {
-   "year": 2026,
-   "label": "Optimized Finite-Cutoff Spectral Ceilings: Matched-Weight Separation, the Exact Finite-n Optimizer, and the Finite-vs-Unbounded Cutoff Dichotomy",
-   "doi": "10.5281/zenodo.24968382",
-   "url": "https://doi.org/10.5281/zenodo.24968382",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). Optimized Finite-Cutoff Spectral Ceilings: Matched-Weight Separation, the Exact Finite-n Optimizer, and the Finite-vs-Unbounded Cutoff Dichotomy (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24968382"
-  },
-  {
-   "year": 2026,
-   "label": "Sharp Bounds and Finite-Moment Reconstruction of the Einstein Coefficient in One-Loop Induced Gravity",
-   "doi": "10.5281/zenodo.24970983",
-   "url": "https://doi.org/10.5281/zenodo.24970983",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). Sharp Bounds and Finite-Moment Reconstruction of the Einstein Coefficient in One-Loop Induced Gravity (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24970983"
-  },
-  {
-   "year": 2026,
-   "label": "Spectral gaps of block projection covariances without a balance assumption",
-   "doi": "10.5281/zenodo.25151331",
-   "url": "https://doi.org/10.5281/zenodo.25151331",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). Spectral gaps of block projection covariances without a balance assumption (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25151331"
-  },
-  {
-   "year": 2026,
-   "label": "Minimax Relative Entropy for Fixed-Cardinality Sampling: Equality and Combinatorial Designs",
-   "doi": "10.5281/zenodo.25152570",
-   "url": "https://doi.org/10.5281/zenodo.25152570",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). Minimax Relative Entropy for Fixed-Cardinality Sampling: Equality and Combinatorial Designs (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25152570"
-  },
-  {
-   "year": 2026,
-   "label": "Limits of Observability in Strongly Connected Determinantal Systems: Spectral gaps, hidden cycles, and precision barriers",
-   "doi": "10.5281/zenodo.25246087",
-   "url": "https://doi.org/10.5281/zenodo.25246087",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). Limits of Observability in Strongly Connected Determinantal Systems: Spectral gaps, hidden cycles, and precision barriers (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25246087"
-  },
-  {
-   "year": 2026,
-   "label": "The Mathematics of Bias: Evidence Retention, Correction Delay, and Compounding Harm",
-   "doi": "10.5281/zenodo.25250499",
-   "url": "https://doi.org/10.5281/zenodo.25250499",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). The Mathematics of Bias: Evidence Retention, Correction Delay, and Compounding Harm (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25250499"
-  },
-  {
-   "year": 2026,
-   "label": "Universal Upgrade Certification in Stationary Mixing Markov Systems: A complexity separation for reusable behavioral guarantees",
-   "doi": "10.5281/zenodo.25252332",
-   "url": "https://doi.org/10.5281/zenodo.25252332",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). Universal Upgrade Certification in Stationary Mixing Markov Systems: A complexity separation for reusable behavioral guarantees (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25252332"
-  },
-  {
-   "year": 2026,
-   "label": "Sharp Coincidence Ambiguity under Marginal–Sum Reduction: Exact Moment-Repair Thresholds and Related Finite Quantum Clock Bounds",
-   "doi": "10.5281/zenodo.25253944",
-   "url": "https://doi.org/10.5281/zenodo.25253944",
-   "version": "1.0.0",
-   "citation": "White, Terrynce A. (2026). Sharp Coincidence Ambiguity under Marginal–Sum Reduction: Exact Moment-Repair Thresholds and Related Finite Quantum Clock Bounds (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25253944"
-  }
- ],
- "conceptDois": [
-  "10.5281/zenodo.23219813",
-  "10.5281/zenodo.24517740",
-  "10.5281/zenodo.24884412",
-  "10.5281/zenodo.24960313",
-  "10.5281/zenodo.24960454",
-  "10.5281/zenodo.24960574",
-  "10.5281/zenodo.24963237",
-  "10.5281/zenodo.24963301",
-  "10.5281/zenodo.24968381",
-  "10.5281/zenodo.24970982",
-  "10.5281/zenodo.25151330",
-  "10.5281/zenodo.25152569",
-  "10.5281/zenodo.25246086",
-  "10.5281/zenodo.25250498",
-  "10.5281/zenodo.25252331",
-  "10.5281/zenodo.25253943"
- ],
- "publicProjects": [
-  {
-   "heading": "Applications and living systems",
-   "items": [
+  "author": "Terrynce White",
+  "updated": "2026-12-22",
+  "scope": "Existing public bibliographic records and public repository links only; resolve DOIs for canonical citation metadata. Initial inventory, not exhaustive.",
+  "works": [
     {
-     "name": "openline-genie",
-     "url": "https://github.com/terryncew/openline-genie",
-     "title": "OpenLine Genie & Living Projects"
+      "year": 2025,
+      "label": "Coherence Dynamics v1.2",
+      "doi": "10.5281/zenodo.17476985",
+      "url": "https://doi.org/10.5281/zenodo.17476985"
     },
     {
-     "name": "openline-living-projects",
-     "url": "https://github.com/terryncew/openline-living-projects",
-     "title": "OpenLine Living Projects"
+      "year": 2026,
+      "label": "Receiver-Owned Authority for AI Agents: Portable Mandates, Receiver Enforcement, and Verifiable Receipts",
+      "doi": "10.5281/zenodo.23219814",
+      "url": "https://doi.org/10.5281/zenodo.23219814"
     },
     {
-     "name": "openline",
-     "url": "https://github.com/terryncew/openline",
-     "title": "openline"
+      "year": 2026,
+      "label": "Receiver-Side Authorization Failures in Cross-Boundary AI Agent Systems",
+      "doi": "10.5281/zenodo.23358012",
+      "url": "https://doi.org/10.5281/zenodo.23358012"
     },
     {
-     "name": "openline-connect",
-     "url": "https://github.com/terryncew/openline-connect",
-     "title": "OpenLine Connect"
+      "year": 2026,
+      "label": "OpenLine Technical Lineage",
+      "doi": "10.5281/zenodo.23406372",
+      "url": "https://doi.org/10.5281/zenodo.23406372"
     },
     {
-     "name": "openline-world",
-     "url": "https://github.com/terryncew/openline-world",
-     "title": "OpenLine World"
+      "year": 2026,
+      "label": "How Do We Know the AI Actually Stopped? Consequence-Boundary Verification for Autonomous Systems",
+      "doi": "10.5281/zenodo.24517741",
+      "url": "https://doi.org/10.5281/zenodo.24517741"
     },
     {
-     "name": "openline-idea-layer",
-     "url": "https://github.com/terryncew/openline-idea-layer",
-     "title": "OpenLine Idea Layer"
+      "year": 2026,
+      "label": "The Comparator Is Part of the Discovery",
+      "doi": "10.5281/zenodo.24324914",
+      "url": "https://doi.org/10.5281/zenodo.24324914"
     },
     {
-     "name": "openline-robot-academy",
-     "url": "https://github.com/terryncew/openline-robot-academy",
-     "title": "OpenLine Robot Academy"
+      "year": 2026,
+      "label": "When a Sensor Loses Its Oracle",
+      "doi": "10.5281/zenodo.24324955",
+      "url": "https://doi.org/10.5281/zenodo.24324955"
     },
     {
-     "name": "openline-department-of-history",
-     "url": "https://github.com/terryncew/openline-department-of-history",
-     "title": "OpenLine Department of History"
+      "year": 2026,
+      "label": "Own Witness / Custody-Separated Claim Standing",
+      "doi": "10.5281/zenodo.24325303",
+      "url": "https://doi.org/10.5281/zenodo.24325303"
     },
     {
-     "name": "openline-canon-coach",
-     "url": "https://github.com/terryncew/openline-canon-coach",
-     "title": "openline-canon-coach"
+      "year": 2026,
+      "label": "Continuity Is the Capability",
+      "doi": "10.5281/zenodo.24327242",
+      "url": "https://doi.org/10.5281/zenodo.24327242"
     },
     {
-     "name": "openline-discovery-market",
-     "url": "https://github.com/terryncew/openline-discovery-market",
-     "title": "openline-discovery-market"
+      "year": 2026,
+      "label": "A Robot Should Know When Its Bus Is Gone",
+      "doi": "10.5281/zenodo.24327314",
+      "url": "https://doi.org/10.5281/zenodo.24327314"
     },
     {
-     "name": "openline-vote-lab",
-     "url": "https://github.com/terryncew/openline-vote-lab",
-     "title": "openline-vote-lab"
+      "year": 2026,
+      "label": "Resource-Bounded Recursive Emergence: Finite-Horizon Certification of Preparation-Dependent Transformations",
+      "doi": "10.5281/zenodo.24884413",
+      "url": "https://doi.org/10.5281/zenodo.24884413"
+    },
+    {
+      "year": null,
+      "label": "Title pending registry verification",
+      "doi": "10.5281/zenodo.24917901",
+      "url": "https://doi.org/10.5281/zenodo.24917901",
+      "note": "DOI supplied by author; public record metadata not independently retrieved."
+    },
+    {
+      "year": 2026,
+      "label": "Paper 2 (title pending registry verification)",
+      "doi": "10.5281/zenodo.24918583",
+      "url": "https://doi.org/10.5281/zenodo.24918583",
+      "note": "Public status confirmed by author; registry metadata not independently retrieved."
+    },
+    {
+      "year": 2026,
+      "label": "Paper 3 (title pending registry verification)",
+      "doi": "10.5281/zenodo.24918591",
+      "url": "https://doi.org/10.5281/zenodo.24918591",
+      "note": "Public status confirmed by author; registry metadata not independently retrieved."
+    },
+    {
+      "year": 2026,
+      "label": "Alphabet-Sensitive Adaptive Cut Laws",
+      "doi": "10.5281/zenodo.24920351",
+      "url": "https://doi.org/10.5281/zenodo.24920351",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Alphabet-Sensitive Adaptive Cut Laws (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24920351"
+    },
+    {
+      "year": 2026,
+      "label": "Spectral Flexibility Inversion, Missing-Link Resolvents, and Causal Settlement in Lossy One-Hop Recourse Networks",
+      "doi": "10.5281/zenodo.24960314",
+      "url": "https://doi.org/10.5281/zenodo.24960314",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Spectral Flexibility Inversion, Missing-Link Resolvents, and Causal Settlement in Lossy One-Hop Recourse Networks (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24960314"
+    },
+    {
+      "year": 2026,
+      "label": "When Solving One Problem Finances Another: Causal-Settlement Gates, Regenerative Renewal Boundaries, and an Executable Falsifier for Compounding Claims",
+      "doi": "10.5281/zenodo.24960455",
+      "url": "https://doi.org/10.5281/zenodo.24960455",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). When Solving One Problem Finances Another: Causal-Settlement Gates, Regenerative Renewal Boundaries, and an Executable Falsifier for Compounding Claims (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24960455"
+    },
+    {
+      "year": 2026,
+      "label": "From Coherence Dynamics to Causal Settlement: Resource-Gated Thresholds, the Formal Disposition of the Terrynce Curve, and the Three Gates of Verifiable Capability",
+      "doi": "10.5281/zenodo.24960575",
+      "url": "https://doi.org/10.5281/zenodo.24960575",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). From Coherence Dynamics to Causal Settlement: Resource-Gated Thresholds, the Formal Disposition of the Terrynce Curve, and the Three Gates of Verifiable Capability (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24960575"
+    },
+    {
+      "year": 2026,
+      "label": "The Price of the Scar: Spectral Positivity and the Limits of Composite Gravity",
+      "doi": "10.5281/zenodo.24963238",
+      "url": "https://doi.org/10.5281/zenodo.24963238",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). The Price of the Scar: Spectral Positivity and the Limits of Composite Gravity (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24963238"
+    },
+    {
+      "year": 2026,
+      "label": "Weak-Coupling Binding Obstructions for Emergent Spin-Two Modes in Background-Independent Quantum Matter",
+      "doi": "10.5281/zenodo.24963302",
+      "url": "https://doi.org/10.5281/zenodo.24963302",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Weak-Coupling Binding Obstructions for Emergent Spin-Two Modes in Background-Independent Quantum Matter (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24963302"
+    },
+    {
+      "year": 2026,
+      "label": "Optimized Finite-Cutoff Spectral Ceilings: Matched-Weight Separation, the Exact Finite-n Optimizer, and the Finite-vs-Unbounded Cutoff Dichotomy",
+      "doi": "10.5281/zenodo.24968382",
+      "url": "https://doi.org/10.5281/zenodo.24968382",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Optimized Finite-Cutoff Spectral Ceilings: Matched-Weight Separation, the Exact Finite-n Optimizer, and the Finite-vs-Unbounded Cutoff Dichotomy (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24968382"
+    },
+    {
+      "year": 2026,
+      "label": "Sharp Bounds and Finite-Moment Reconstruction of the Einstein Coefficient in One-Loop Induced Gravity",
+      "doi": "10.5281/zenodo.24970983",
+      "url": "https://doi.org/10.5281/zenodo.24970983",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Sharp Bounds and Finite-Moment Reconstruction of the Einstein Coefficient in One-Loop Induced Gravity (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24970983"
+    },
+    {
+      "year": 2026,
+      "label": "Spectral gaps of block projection covariances without a balance assumption",
+      "doi": "10.5281/zenodo.25151331",
+      "url": "https://doi.org/10.5281/zenodo.25151331",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Spectral gaps of block projection covariances without a balance assumption (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25151331"
+    },
+    {
+      "year": 2026,
+      "label": "Minimax Relative Entropy for Fixed-Cardinality Sampling: Equality and Combinatorial Designs",
+      "doi": "10.5281/zenodo.25152570",
+      "url": "https://doi.org/10.5281/zenodo.25152570",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Minimax Relative Entropy for Fixed-Cardinality Sampling: Equality and Combinatorial Designs (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25152570"
+    },
+    {
+      "year": 2026,
+      "label": "Limits of Observability in Strongly Connected Determinantal Systems: Spectral gaps, hidden cycles, and precision barriers",
+      "doi": "10.5281/zenodo.25246087",
+      "url": "https://doi.org/10.5281/zenodo.25246087",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Limits of Observability in Strongly Connected Determinantal Systems: Spectral gaps, hidden cycles, and precision barriers (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25246087"
+    },
+    {
+      "year": 2026,
+      "label": "The Mathematics of Bias: Evidence Retention, Correction Delay, and Compounding Harm",
+      "doi": "10.5281/zenodo.25250499",
+      "url": "https://doi.org/10.5281/zenodo.25250499",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). The Mathematics of Bias: Evidence Retention, Correction Delay, and Compounding Harm (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25250499"
+    },
+    {
+      "year": 2026,
+      "label": "Universal Upgrade Certification in Stationary Mixing Markov Systems: A complexity separation for reusable behavioral guarantees",
+      "doi": "10.5281/zenodo.25252332",
+      "url": "https://doi.org/10.5281/zenodo.25252332",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Universal Upgrade Certification in Stationary Mixing Markov Systems: A complexity separation for reusable behavioral guarantees (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25252332"
+    },
+    {
+      "year": 2026,
+      "label": "Sharp Coincidence Ambiguity under Marginal–Sum Reduction: Exact Moment-Repair Thresholds and Related Finite Quantum Clock Bounds",
+      "doi": "10.5281/zenodo.25253944",
+      "url": "https://doi.org/10.5281/zenodo.25253944",
+      "version": "1.0.0",
+      "citation": "White, Terrynce A. (2026). Sharp Coincidence Ambiguity under Marginal–Sum Reduction: Exact Moment-Repair Thresholds and Related Finite Quantum Clock Bounds (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25253944"
     }
-   ]
-  },
-  {
-   "heading": "Energy, physical engineering and space",
-   "items": [
+  ],
+  "conceptDois": [
+    "10.5281/zenodo.23219813",
+    "10.5281/zenodo.24517740",
+    "10.5281/zenodo.24884412",
+    "10.5281/zenodo.24960313",
+    "10.5281/zenodo.24960454",
+    "10.5281/zenodo.24960574",
+    "10.5281/zenodo.24963237",
+    "10.5281/zenodo.24963301",
+    "10.5281/zenodo.24968381",
+    "10.5281/zenodo.24970982",
+    "10.5281/zenodo.25151330",
+    "10.5281/zenodo.25152569",
+    "10.5281/zenodo.25246086",
+    "10.5281/zenodo.25250498",
+    "10.5281/zenodo.25252331",
+    "10.5281/zenodo.25253943"
+  ],
+  "publicProjects": [
     {
-     "name": "openline-energy",
-     "url": "https://github.com/terryncew/openline-energy",
-     "title": "OpenLine Energy — California Plug-In Solar Explorer"
+      "heading": "Applications and living systems",
+      "items": [
+        {
+          "name": "openline-genie",
+          "url": "https://github.com/terryncew/openline-genie",
+          "title": "OpenLine Genie & Living Projects"
+        },
+        {
+          "name": "openline-living-projects",
+          "url": "https://github.com/terryncew/openline-living-projects",
+          "title": "OpenLine Living Projects"
+        },
+        {
+          "name": "openline-independent-frontier-stack",
+          "url": "https://github.com/terryncew/openline-independent-frontier-stack",
+          "title": "OpenLine Independent Frontier Stack"
+        },
+        {
+          "name": "openline",
+          "url": "https://github.com/terryncew/openline",
+          "title": "openline"
+        },
+        {
+          "name": "openline-connect",
+          "url": "https://github.com/terryncew/openline-connect",
+          "title": "OpenLine Connect"
+        },
+        {
+          "name": "openline-world",
+          "url": "https://github.com/terryncew/openline-world",
+          "title": "OpenLine World"
+        },
+        {
+          "name": "openline-idea-layer",
+          "url": "https://github.com/terryncew/openline-idea-layer",
+          "title": "OpenLine Idea Layer"
+        },
+        {
+          "name": "openline-robot-academy",
+          "url": "https://github.com/terryncew/openline-robot-academy",
+          "title": "OpenLine Robot Academy"
+        },
+        {
+          "name": "openline-department-of-history",
+          "url": "https://github.com/terryncew/openline-department-of-history",
+          "title": "OpenLine Department of History"
+        },
+        {
+          "name": "openline-canon-coach",
+          "url": "https://github.com/terryncew/openline-canon-coach",
+          "title": "openline-canon-coach"
+        },
+        {
+          "name": "openline-discovery-market",
+          "url": "https://github.com/terryncew/openline-discovery-market",
+          "title": "openline-discovery-market"
+        },
+        {
+          "name": "openline-vote-lab",
+          "url": "https://github.com/terryncew/openline-vote-lab",
+          "title": "openline-vote-lab"
+        }
+      ]
     },
     {
-     "name": "openline-energy-autopilot",
-     "url": "https://github.com/terryncew/openline-energy-autopilot",
-     "title": "OpenLine Energy Autopilot"
+      "heading": "Energy, physical engineering and space",
+      "items": [
+        {
+          "name": "openline-energy",
+          "url": "https://github.com/terryncew/openline-energy",
+          "title": "OpenLine Energy — California Plug-In Solar Explorer"
+        },
+        {
+          "name": "openline-energy-autopilot",
+          "url": "https://github.com/terryncew/openline-energy-autopilot",
+          "title": "OpenLine Energy Autopilot"
+        },
+        {
+          "name": "openline-living-energy",
+          "url": "https://github.com/terryncew/openline-living-energy",
+          "title": "OpenLine Living Energy"
+        },
+        {
+          "name": "openline-physical-witness",
+          "url": "https://github.com/terryncew/openline-physical-witness",
+          "title": "OpenLine Sensors (Physical Witness)"
+        },
+        {
+          "name": "orbital-datacenter-001",
+          "url": "https://github.com/terryncew/orbital-datacenter-001",
+          "title": "Integrated Structural Thermal Management for Orbital Computing"
+        },
+        {
+          "name": "orbital-datacenter-002",
+          "url": "https://github.com/terryncew/orbital-datacenter-002",
+          "title": "Reusable Thermal-Structural Spines for Orbital Computing"
+        },
+        {
+          "name": "openline-invention-prototypes",
+          "url": "https://github.com/terryncew/openline-invention-prototypes",
+          "title": "Continuity Input Bridge and Self-Healing Servo Controller"
+        }
+      ]
     },
     {
-     "name": "openline-living-energy",
-     "url": "https://github.com/terryncew/openline-living-energy",
-     "title": "OpenLine Living Energy"
+      "heading": "Mathematics, coherence and research",
+      "items": [
+        {
+          "name": "resource-bounded-recursive-emergence",
+          "url": "https://github.com/terryncew/resource-bounded-recursive-emergence",
+          "title": "Resource-Bounded Recursive Emergence"
+        },
+        {
+          "name": "terrynce-curve-emergence-tuner",
+          "url": "https://github.com/terryncew/terrynce-curve-emergence-tuner",
+          "title": "terrynce-curve-emergence-tuner"
+        },
+        {
+          "name": "dynamic-sentience-maps",
+          "url": "https://github.com/terryncew/dynamic-sentience-maps",
+          "title": "dynamic-sentience-maps"
+        },
+        {
+          "name": "openline-csm",
+          "url": "https://github.com/terryncew/openline-csm",
+          "title": "openline-csm"
+        },
+        {
+          "name": "openline-paper",
+          "url": "https://github.com/terryncew/openline-paper",
+          "title": "openline-paper"
+        },
+        {
+          "name": "openline-technical-notes",
+          "url": "https://github.com/terryncew/openline-technical-notes",
+          "title": "openline-technical-notes"
+        },
+        {
+          "name": "openline-reports",
+          "url": "https://github.com/terryncew/openline-reports",
+          "title": "openline-reports"
+        },
+        {
+          "name": "error-hunt",
+          "url": "https://github.com/terryncew/error-hunt",
+          "title": "error-hunt"
+        }
+      ]
     },
     {
-     "name": "openline-physical-witness",
-     "url": "https://github.com/terryncew/openline-physical-witness",
-     "title": "OpenLine Sensors (Physical Witness)"
+      "heading": "Agent authorization and evidence",
+      "items": [
+        {
+          "name": "openline-core",
+          "url": "https://github.com/terryncew/openline-core",
+          "title": "openline-core"
+        },
+        {
+          "name": "openline-wallet",
+          "url": "https://github.com/terryncew/openline-wallet",
+          "title": "openline-wallet"
+        },
+        {
+          "name": "openline-receipt-gate",
+          "url": "https://github.com/terryncew/openline-receipt-gate",
+          "title": "openline-receipt-gate"
+        },
+        {
+          "name": "openline-airlock",
+          "url": "https://github.com/terryncew/openline-airlock",
+          "title": "openline-airlock"
+        },
+        {
+          "name": "olp-wire-canon",
+          "url": "https://github.com/terryncew/olp-wire-canon",
+          "title": "olp-wire-canon"
+        },
+        {
+          "name": "openline-otel",
+          "url": "https://github.com/terryncew/openline-otel",
+          "title": "openline-otel"
+        },
+        {
+          "name": "openline-otel-js",
+          "url": "https://github.com/terryncew/openline-otel-js",
+          "title": "openline-otel-js"
+        },
+        {
+          "name": "openline-claim-graph",
+          "url": "https://github.com/terryncew/openline-claim-graph",
+          "title": "openline-claim-graph"
+        },
+        {
+          "name": "openline-proof-adapter",
+          "url": "https://github.com/terryncew/openline-proof-adapter",
+          "title": "openline-proof-adapter"
+        },
+        {
+          "name": "openline-evidence-interop",
+          "url": "https://github.com/terryncew/openline-evidence-interop",
+          "title": "openline-evidence-interop"
+        },
+        {
+          "name": "openline-exchange",
+          "url": "https://github.com/terryncew/openline-exchange",
+          "title": "openline-exchange"
+        },
+        {
+          "name": "openline-mesh-adapter",
+          "url": "https://github.com/terryncew/openline-mesh-adapter",
+          "title": "openline-mesh-adapter"
+        },
+        {
+          "name": "openline-lite",
+          "url": "https://github.com/terryncew/openline-lite",
+          "title": "openline-lite"
+        },
+        {
+          "name": "olp-standing-profile",
+          "url": "https://github.com/terryncew/olp-standing-profile",
+          "title": "olp-standing-profile"
+        },
+        {
+          "name": "mandate-ledger",
+          "url": "https://github.com/terryncew/mandate-ledger",
+          "title": "mandate-ledger"
+        },
+        {
+          "name": "ov-poc-standard",
+          "url": "https://github.com/terryncew/ov-poc-standard",
+          "title": "ov-poc-standard"
+        },
+        {
+          "name": "openline-kill-switch",
+          "url": "https://github.com/terryncew/openline-kill-switch",
+          "title": "openline-kill-switch"
+        },
+        {
+          "name": "denial-recall",
+          "url": "https://github.com/terryncew/denial-recall",
+          "title": "denial-recall"
+        }
+      ]
     },
     {
-     "name": "orbital-datacenter-001",
-     "url": "https://github.com/terryncew/orbital-datacenter-001",
-     "title": "Integrated Structural Thermal Management for Orbital Computing"
-    },
-    {
-     "name": "orbital-datacenter-002",
-     "url": "https://github.com/terryncew/orbital-datacenter-002",
-     "title": "Reusable Thermal-Structural Spines for Orbital Computing"
-    },
-    {
-     "name": "openline-invention-prototypes",
-     "url": "https://github.com/terryncew/openline-invention-prototypes",
-     "title": "Continuity Input Bridge and Self-Healing Servo Controller"
+      "heading": "Agent memory, continuity and evaluation",
+      "items": [
+        {
+          "name": "openline-agents",
+          "url": "https://github.com/terryncew/openline-agents",
+          "title": "openline-agents"
+        },
+        {
+          "name": "openline-agent-watchdog",
+          "url": "https://github.com/terryncew/openline-agent-watchdog",
+          "title": "openline-agent-watchdog"
+        },
+        {
+          "name": "openline-memory-quickstart",
+          "url": "https://github.com/terryncew/openline-memory-quickstart",
+          "title": "openline-memory-quickstart"
+        },
+        {
+          "name": "openline-verified-memory",
+          "url": "https://github.com/terryncew/openline-verified-memory",
+          "title": "openline-verified-memory"
+        },
+        {
+          "name": "openline-ace",
+          "url": "https://github.com/terryncew/openline-ace",
+          "title": "openline-ace"
+        },
+        {
+          "name": "openline-eval-airlock",
+          "url": "https://github.com/terryncew/openline-eval-airlock",
+          "title": "openline-eval-airlock"
+        },
+        {
+          "name": "openline-swarm-improvement-gate",
+          "url": "https://github.com/terryncew/openline-swarm-improvement-gate",
+          "title": "openline-swarm-improvement-gate"
+        },
+        {
+          "name": "openline-history-laundering-harness",
+          "url": "https://github.com/terryncew/openline-history-laundering-harness",
+          "title": "openline-history-laundering-harness"
+        },
+        {
+          "name": "agent-successor-benchmark",
+          "url": "https://github.com/terryncew/agent-successor-benchmark",
+          "title": "agent-successor-benchmark"
+        },
+        {
+          "name": "openline-audit-debt-harness",
+          "url": "https://github.com/terryncew/openline-audit-debt-harness",
+          "title": "openline-audit-debt-harness"
+        },
+        {
+          "name": "openline-half-life",
+          "url": "https://github.com/terryncew/openline-half-life",
+          "title": "openline-half-life"
+        },
+        {
+          "name": "openline-langgraph",
+          "url": "https://github.com/terryncew/openline-langgraph",
+          "title": "openline-langgraph"
+        },
+        {
+          "name": "openline-provider-sandbox",
+          "url": "https://github.com/terryncew/openline-provider-sandbox",
+          "title": "openline-provider-sandbox"
+        },
+        {
+          "name": "openline-rsi",
+          "url": "https://github.com/terryncew/openline-rsi",
+          "title": "openline-rsi"
+        },
+        {
+          "name": "openline-bureau",
+          "url": "https://github.com/terryncew/openline-bureau",
+          "title": "openline-bureau"
+        },
+        {
+          "name": "agent-authority-conformance-benchmark",
+          "url": "https://github.com/terryncew/agent-authority-conformance-benchmark",
+          "title": "agent-authority-conformance-benchmark"
+        },
+        {
+          "name": "openline-skills-lab",
+          "url": "https://github.com/terryncew/openline-skills-lab",
+          "title": "openline-skills-lab"
+        },
+        {
+          "name": "openline-handoff-state",
+          "url": "https://github.com/terryncew/openline-handoff-state",
+          "title": "openline-handoff-state"
+        },
+        {
+          "name": "openline-weight-space-repair",
+          "url": "https://github.com/terryncew/openline-weight-space-repair",
+          "title": "openline-weight-space-repair"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "heading": "Mathematics, coherence and research",
-   "items": [
+  ],
+  "additionalPublicResources": [
     {
-     "name": "resource-bounded-recursive-emergence",
-     "url": "https://github.com/terryncew/resource-bounded-recursive-emergence",
-     "title": "Resource-Bounded Recursive Emergence"
+      "title": "OpenLine Genie — public applications",
+      "url": "https://github.com/terryncew/openline-genie#2-included-applications-v120-rc3-seven-application-local-suite",
+      "items": [
+        "Energy Commons",
+        "Advocate + Case Packet",
+        "Capability Commons",
+        "Science",
+        "Civic",
+        "Neighborhood / ClearCovenant",
+        "Robotics Studio"
+      ]
     },
     {
-     "name": "terrynce-curve-emergence-tuner",
-     "url": "https://github.com/terryncew/terrynce-curve-emergence-tuner",
-     "title": "terrynce-curve-emergence-tuner"
+      "title": "Chip-package research",
+      "url": "https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/README.md"
     },
     {
-     "name": "dynamic-sentience-maps",
-     "url": "https://github.com/terryncew/dynamic-sentience-maps",
-     "title": "dynamic-sentience-maps"
+      "title": "Sir Terrynce's Almanac",
+      "url": "https://terrynce.substack.com"
     },
     {
-     "name": "openline-csm",
-     "url": "https://github.com/terryncew/openline-csm",
-     "title": "openline-csm"
+      "title": "The Price of Gaslighting",
+      "url": "https://terrynce.substack.com/p/the-price-of-gaslighting",
+      "companionDoi": "10.5281/zenodo.25250499"
     },
     {
-     "name": "openline-paper",
-     "url": "https://github.com/terryncew/openline-paper",
-     "title": "openline-paper"
+      "title": "The Mathematics of Being Ignored",
+      "url": "https://terrynce.substack.com/p/the-mathematics-of-being-ignored"
     },
     {
-     "name": "openline-technical-notes",
-     "url": "https://github.com/terryncew/openline-technical-notes",
-     "title": "openline-technical-notes"
-    },
-    {
-     "name": "openline-reports",
-     "url": "https://github.com/terryncew/openline-reports",
-     "title": "openline-reports"
-    },
-    {
-     "name": "error-hunt",
-     "url": "https://github.com/terryncew/error-hunt",
-     "title": "error-hunt"
+      "title": "Chip-package matched comparison reproduction",
+      "url": "https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/REPRODUCE.md#stage-1--tournament-ablation"
     }
-   ]
-  },
-  {
-   "heading": "Agent authorization and evidence",
-   "items": [
-    {
-     "name": "openline-core",
-     "url": "https://github.com/terryncew/openline-core",
-     "title": "openline-core"
-    },
-    {
-     "name": "openline-wallet",
-     "url": "https://github.com/terryncew/openline-wallet",
-     "title": "openline-wallet"
-    },
-    {
-     "name": "openline-receipt-gate",
-     "url": "https://github.com/terryncew/openline-receipt-gate",
-     "title": "openline-receipt-gate"
-    },
-    {
-     "name": "openline-airlock",
-     "url": "https://github.com/terryncew/openline-airlock",
-     "title": "openline-airlock"
-    },
-    {
-     "name": "olp-wire-canon",
-     "url": "https://github.com/terryncew/olp-wire-canon",
-     "title": "olp-wire-canon"
-    },
-    {
-     "name": "openline-otel",
-     "url": "https://github.com/terryncew/openline-otel",
-     "title": "openline-otel"
-    },
-    {
-     "name": "openline-otel-js",
-     "url": "https://github.com/terryncew/openline-otel-js",
-     "title": "openline-otel-js"
-    },
-    {
-     "name": "openline-claim-graph",
-     "url": "https://github.com/terryncew/openline-claim-graph",
-     "title": "openline-claim-graph"
-    },
-    {
-     "name": "openline-proof-adapter",
-     "url": "https://github.com/terryncew/openline-proof-adapter",
-     "title": "openline-proof-adapter"
-    },
-    {
-     "name": "openline-evidence-interop",
-     "url": "https://github.com/terryncew/openline-evidence-interop",
-     "title": "openline-evidence-interop"
-    },
-    {
-     "name": "openline-exchange",
-     "url": "https://github.com/terryncew/openline-exchange",
-     "title": "openline-exchange"
-    },
-    {
-     "name": "openline-mesh-adapter",
-     "url": "https://github.com/terryncew/openline-mesh-adapter",
-     "title": "openline-mesh-adapter"
-    },
-    {
-     "name": "openline-lite",
-     "url": "https://github.com/terryncew/openline-lite",
-     "title": "openline-lite"
-    },
-    {
-     "name": "olp-standing-profile",
-     "url": "https://github.com/terryncew/olp-standing-profile",
-     "title": "olp-standing-profile"
-    },
-    {
-     "name": "mandate-ledger",
-     "url": "https://github.com/terryncew/mandate-ledger",
-     "title": "mandate-ledger"
-    },
-    {
-     "name": "ov-poc-standard",
-     "url": "https://github.com/terryncew/ov-poc-standard",
-     "title": "ov-poc-standard"
-    },
-    {
-     "name": "openline-kill-switch",
-     "url": "https://github.com/terryncew/openline-kill-switch",
-     "title": "openline-kill-switch"
-    },
-    {
-     "name": "denial-recall",
-     "url": "https://github.com/terryncew/denial-recall",
-     "title": "denial-recall"
-    }
-   ]
-  },
-  {
-   "heading": "Agent memory, continuity and evaluation",
-   "items": [
-    {
-     "name": "openline-agents",
-     "url": "https://github.com/terryncew/openline-agents",
-     "title": "openline-agents"
-    },
-    {
-     "name": "openline-agent-watchdog",
-     "url": "https://github.com/terryncew/openline-agent-watchdog",
-     "title": "openline-agent-watchdog"
-    },
-    {
-     "name": "openline-memory-quickstart",
-     "url": "https://github.com/terryncew/openline-memory-quickstart",
-     "title": "openline-memory-quickstart"
-    },
-    {
-     "name": "openline-verified-memory",
-     "url": "https://github.com/terryncew/openline-verified-memory",
-     "title": "openline-verified-memory"
-    },
-    {
-     "name": "openline-ace",
-     "url": "https://github.com/terryncew/openline-ace",
-     "title": "openline-ace"
-    },
-    {
-     "name": "openline-eval-airlock",
-     "url": "https://github.com/terryncew/openline-eval-airlock",
-     "title": "openline-eval-airlock"
-    },
-    {
-     "name": "openline-swarm-improvement-gate",
-     "url": "https://github.com/terryncew/openline-swarm-improvement-gate",
-     "title": "openline-swarm-improvement-gate"
-    },
-    {
-     "name": "openline-history-laundering-harness",
-     "url": "https://github.com/terryncew/openline-history-laundering-harness",
-     "title": "openline-history-laundering-harness"
-    },
-    {
-     "name": "agent-successor-benchmark",
-     "url": "https://github.com/terryncew/agent-successor-benchmark",
-     "title": "agent-successor-benchmark"
-    },
-    {
-     "name": "openline-audit-debt-harness",
-     "url": "https://github.com/terryncew/openline-audit-debt-harness",
-     "title": "openline-audit-debt-harness"
-    },
-    {
-     "name": "openline-half-life",
-     "url": "https://github.com/terryncew/openline-half-life",
-     "title": "openline-half-life"
-    },
-    {
-     "name": "openline-langgraph",
-     "url": "https://github.com/terryncew/openline-langgraph",
-     "title": "openline-langgraph"
-    },
-    {
-     "name": "openline-provider-sandbox",
-     "url": "https://github.com/terryncew/openline-provider-sandbox",
-     "title": "openline-provider-sandbox"
-    },
-    {
-     "name": "openline-rsi",
-     "url": "https://github.com/terryncew/openline-rsi",
-     "title": "openline-rsi"
-    },
-    {
-     "name": "openline-bureau",
-     "url": "https://github.com/terryncew/openline-bureau",
-     "title": "openline-bureau"
-    },
-    {
-     "name": "agent-authority-conformance-benchmark",
-     "url": "https://github.com/terryncew/agent-authority-conformance-benchmark",
-     "title": "agent-authority-conformance-benchmark"
-    },
-    {
-     "name": "openline-skills-lab",
-     "url": "https://github.com/terryncew/openline-skills-lab",
-     "title": "openline-skills-lab"
-    },
-    {
-     "name": "openline-handoff-state",
-     "url": "https://github.com/terryncew/openline-handoff-state",
-     "title": "openline-handoff-state"
-    },
-    {
-     "name": "openline-weight-space-repair",
-     "url": "https://github.com/terryncew/openline-weight-space-repair",
-     "title": "openline-weight-space-repair"
-    }
-   ]
-  }
- ],
- "additionalPublicResources": [
-  {
-   "title": "OpenLine Genie — public applications",
-   "url": "https://github.com/terryncew/openline-genie#2-included-applications-v120-rc3-seven-application-local-suite",
-   "items": [
-    "Energy Commons",
-    "Advocate + Case Packet",
-    "Capability Commons",
-    "Science",
-    "Civic",
-    "Neighborhood / ClearCovenant",
-    "Robotics Studio"
-   ]
-  },
-  {
-   "title": "Chip-package research",
-   "url": "https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/README.md"
-  },
-  {
-   "title": "Sir Terrynce's Almanac",
-   "url": "https://terrynce.substack.com"
-  },
-  {
-   "title": "The Price of Gaslighting",
-   "url": "https://terrynce.substack.com/p/the-price-of-gaslighting",
-   "companionDoi": "10.5281/zenodo.25250499"
-  }
- ]
+  ]
 }
