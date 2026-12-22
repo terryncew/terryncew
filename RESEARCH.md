@@ -206,6 +206,7 @@ The 63 repository links below are existing public materials, separate from the D
 
 - [Sir Terrynce's Almanac](https://terrynce.substack.com)
 - [The Price of Gaslighting](https://terrynce.substack.com/p/the-price-of-gaslighting) (December 15, 2026) — Companion essay to [The Mathematics of Bias](https://doi.org/10.5281/zenodo.25250499).
+- [The Mathematics of Being Ignored](https://terrynce.substack.com/p/the-mathematics-of-being-ignored) (December 22, 2026) — On the cost of evaluating independent work, the [chip-package design investigation](https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/README.md), and making independent checks easier.
 
 ---
 
