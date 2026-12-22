@@ -10,6 +10,8 @@ Receiver-owned authorization: the system receiving an agent's request decides wh
 
 **[Public research index (living bibliography)](RESEARCH.md)** — Public papers, research, prototypes, applications and software.
 
+Reading [The Mathematics of Being Ignored](https://terrynce.substack.com/p/the-mathematics-of-being-ignored)? Here is the [reproducible chip-package design investigation](https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/README.md), the [matched computational comparison](https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/REPRODUCE.md#stage-1--tournament-ablation), and [The Mathematics of Bias](https://doi.org/10.5281/zenodo.25250499).
+
 ## Start here
 
 - **[Genie](https://github.com/terryncew/openline-genie)** — seven local applications and a custom app builder.
