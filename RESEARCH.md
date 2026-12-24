@@ -2,8 +2,8 @@
 
 Independent research in mathematical physics, emergence, AI authority, scientific verification and applied systems.
 
-**28 DOI records · 64 public project repositories**  
-*Updated December 22, 2026*
+**30 DOI records · 64 public project repositories**  
+*Updated December 24, 2026*
 
 [Publications](#publications) · [Projects and repositories](#public-projects-and-repositories) · [Writing](#published-writing) · [Machine-readable index](research-index.json)
 
@@ -25,6 +25,20 @@ These are examples of what the public artifacts establish, with a direct route t
 ---
 
 ## Publications
+
+### New companion papers — December 24, 2026
+
+**[Architectural Priority in Accountable AI Systems: A Comparative Survey, 2022–2026](https://doi.org/10.5281/zenodo.25616233)**  
+White, Terrynce (2026). Version 1.2.2. Zenodo preprint.  
+DOI: [10.5281/zenodo.25616233](https://doi.org/10.5281/zenodo.25616233)  
+A source-backed chronology and methodology for comparing accountable AI architectures without conflating dated components with integrated deployment or influence.
+
+**[The Architecture of Accountability: Reflexivity, Institutional Power, and Sovereign Intelligence](https://doi.org/10.5281/zenodo.25616281)**  
+White, Terrynce (2026). Version 1.1.0. Zenodo preprint.  
+DOI: [10.5281/zenodo.25616281](https://doi.org/10.5281/zenodo.25616281)  
+The intellectual synthesis connecting verification burdens, correction, authority and sovereign intelligence, with seven prospective tests.
+
+Both open preprints include public source and reproducibility packages. They are AI-assisted, not peer-reviewed, and do not claim universal priority or proven commercial superiority.
 
 ### Mathematics, emergence and resource-bounded systems
 
@@ -123,6 +137,8 @@ These identifiers refer to version families, not additional publications.
 - [10.5281/zenodo.25250498](https://doi.org/10.5281/zenodo.25250498)
 - [10.5281/zenodo.25252331](https://doi.org/10.5281/zenodo.25252331)
 - [10.5281/zenodo.25253943](https://doi.org/10.5281/zenodo.25253943)
+- [10.5281/zenodo.25616232](https://doi.org/10.5281/zenodo.25616232)
+- [10.5281/zenodo.25616280](https://doi.org/10.5281/zenodo.25616280)
 
 </details>
 

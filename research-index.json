@@ -1,6 +1,6 @@
 {
   "author": "Terrynce White",
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "scope": "Existing public bibliographic records and public repository links only; resolve DOIs for canonical citation metadata. Initial inventory, not exhaustive.",
   "works": [
     {
@@ -201,6 +201,52 @@
       "url": "https://doi.org/10.5281/zenodo.25253944",
       "version": "1.0.0",
       "citation": "White, Terrynce A. (2026). Sharp Coincidence Ambiguity under Marginal–Sum Reduction: Exact Moment-Repair Thresholds and Related Finite Quantum Clock Bounds (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25253944"
+    },
+    {
+      "year": 2026,
+      "label": "Architectural Priority in Accountable AI Systems: A Comparative Survey, 2022–2026",
+      "doi": "10.5281/zenodo.25616233",
+      "url": "https://doi.org/10.5281/zenodo.25616233",
+      "version": "1.2.2",
+      "publicationDate": "2026-12-24",
+      "type": "preprint",
+      "license": "CC-BY-4.0",
+      "citation": "White, Terrynce. (2026). Architectural Priority in Accountable AI Systems: A Comparative Survey, 2022–2026 (Version 1.2.2). Zenodo. https://doi.org/10.5281/zenodo.25616233",
+      "description": "A source-backed comparative survey distinguishing conceptual proposals, specifications, scoped software and deployment from priority, recognition and influence.",
+      "keywords": [
+        "accountable AI",
+        "architectural priority",
+        "receiver-side authorization",
+        "cryptographic receipts",
+        "provenance",
+        "portable intelligence",
+        "OpenLine"
+      ],
+      "relatedDoi": "10.5281/zenodo.25616281",
+      "conceptDoi": "10.5281/zenodo.25616232"
+    },
+    {
+      "year": 2026,
+      "label": "The Architecture of Accountability: Reflexivity, Institutional Power, and Sovereign Intelligence",
+      "doi": "10.5281/zenodo.25616281",
+      "url": "https://doi.org/10.5281/zenodo.25616281",
+      "version": "1.1.0",
+      "publicationDate": "2026-12-24",
+      "type": "preprint",
+      "license": "CC-BY-4.0",
+      "citation": "White, Terrynce. (2026). The Architecture of Accountability: Reflexivity, Institutional Power, and Sovereign Intelligence (Version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25616281",
+      "description": "A synthesis linking verification burdens, reflexivity, evidence correction, receiver-owned authority and portable intellectual work to five strategic lanes and seven prospective tests.",
+      "keywords": [
+        "accountability",
+        "reflexivity",
+        "institutional power",
+        "sovereign intelligence",
+        "AI governance",
+        "verification burden",
+        "OpenLine"
+      ],
+      "relatedDoi": "10.5281/zenodo.25616233",
+      "conceptDoi": "10.5281/zenodo.25616280"
     }
   ],
   "conceptDois": [
@@ -219,7 +265,9 @@
     "10.5281/zenodo.25246086",
     "10.5281/zenodo.25250498",
     "10.5281/zenodo.25252331",
-    "10.5281/zenodo.25253943"
+    "10.5281/zenodo.25253943",
+    "10.5281/zenodo.25616232",
+    "10.5281/zenodo.25616280"
   ],
   "publicProjects": [
     {

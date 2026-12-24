@@ -8,7 +8,9 @@ Receiver-owned authorization: the system receiving an agent's request decides wh
 
 ## Research and publications
 
-**[Public research index (living bibliography)](RESEARCH.md)** — Public papers, research, prototypes, applications and software.
+**[Public research index (living bibliography)](RESEARCH.md)** — Public papers, research, prototypes, applications and software. [Machine-readable research index](research-index.json).
+
+**New companion preprints (December 24, 2026):** [Architectural Priority in Accountable AI Systems](https://doi.org/10.5281/zenodo.25616233) documents the bounded technical chronology; [The Architecture of Accountability](https://doi.org/10.5281/zenodo.25616281) connects the research to institutional power and sovereign intelligence. Both include inspectable public evidence packages.
 
 Reading [The Mathematics of Being Ignored](https://terrynce.substack.com/p/the-mathematics-of-being-ignored)? Here is the [reproducible chip-package design investigation](https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/README.md), the [matched computational comparison](https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/REPRODUCE.md#stage-1--tournament-ablation), and [The Mathematics of Bias](https://doi.org/10.5281/zenodo.25250499).
 
