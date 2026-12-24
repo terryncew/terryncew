@@ -651,5 +651,12 @@
       "title": "Chip-package matched comparison reproduction",
       "url": "https://github.com/terryncew/openline-genie/blob/main/research/chip-packaging/REPRODUCE.md#stage-1--tournament-ablation"
     }
-  ]
+  ],
+  "convergenceRegister": {
+    "title": "Prospective Convergence Register",
+    "url": "https://github.com/terryncew/terryncew/blob/main/CONVERGENCE_REGISTER.md",
+    "machineReadableUrl": "https://github.com/terryncew/terryncew/blob/main/convergence-register.json",
+    "created": "2026-12-24",
+    "scope": "Frozen published predictions and dated public comparator evidence; historical observations unscored."
+  }
 }

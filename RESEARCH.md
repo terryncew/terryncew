@@ -5,7 +5,7 @@ Independent research in mathematical physics, emergence, AI authority, scientifi
 **30 DOI records · 64 public project repositories**  
 *Updated December 24, 2026*
 
-[Publications](#publications) · [Projects and repositories](#public-projects-and-repositories) · [Writing](#published-writing) · [Machine-readable index](research-index.json)
+[Publications](#publications) · [Projects and repositories](#public-projects-and-repositories) · [Writing](#published-writing) · [Machine-readable index](research-index.json) · [Prospective convergence register](CONVERGENCE_REGISTER.md)
 
 This living bibliography lists existing public work. It is not an exhaustive registry export. DOI landing pages provide canonical citation metadata, versions and licenses. Inclusion does not imply peer review.
 

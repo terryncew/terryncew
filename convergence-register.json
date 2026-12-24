@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0.0",
+  "created": "2026-12-24",
+  "updated": "2026-12-24",
+  "owner": "Terrynce White",
+  "purpose": "A prospective, correction-preserving account of dated predictions, implemented capabilities and external convergence, without inference of copying, priority or market superiority.",
+  "canonical_publications": [
+    {
+      "doi": "10.5281/zenodo.25616233",
+      "role": "Bounded technical chronology; distinguishes stage, originality, influence, adoption and recognition"
+    },
+    {
+      "doi": "10.5281/zenodo.25616281",
+      "role": "Intellectual synthesis; seven frozen prospective hypotheses"
+    }
+  ],
+  "rules": [
+    "Published version is controlling; summaries are navigation aids. Preserve original thresholds, dates and definitions. Register any change as a new version before observing its outcome; do not silently replace a prediction.",
+    "Classify pre-freeze observations as historical baseline, never as scored forecast successes. A broad thesis without a dated measurable falsifier is not a scored prediction.",
+    "Separate event date, first public evidence date, observation date, and assessment date; use null for unknown dates rather than infer them.",
+    "Score HIT, MISS, INDETERMINATE or OPEN only on the original outcome criterion, report denominator, counterevidence and missing cases. No score from resemblance.",
+    "Use matched functional obligations and evidence stages: proposal, mechanism, specification, scoped implementation, live deployment. Record scope and resources. Vendor claim is not independent reproduction.",
+    "Classify overlap as same problem, partial functional convergence, matched obligation or counterexample; record uncertainty and alternative explanations. Precedence does not imply influence. Require authenticated exposure and causal transmission evidence before claiming influence.",
+    "Preserve negative results, prior art and revision history. Append corrections with reason and source; do not delete historical observations. Public evidence only; no private work or credentials, no outreach or new research campaign."
+  ],
+  "strategic_watch": {
+    "status": "UNSCORED_STRATEGIC_THESIS",
+    "recorded_date": "2026-12-24",
+    "statement": "Competing intelligence providers may increase the value of portable work, independently checkable evidence, and owner/receiver-held authority. The objective is user choice, not predicting a particular model vendor winner.",
+    "watch_dimensions": [
+      {
+        "id": "W1",
+        "label": "Cross-provider continuity",
+        "matched_obligation": "Replace model mid-task, preserve accepted checkpoint without copying predecessor credentials; demonstrate continuation and revocation."
+      },
+      {
+        "id": "W2",
+        "label": "Correction after premise withdrawal",
+        "matched_obligation": "Withdraw a premise, reopen every affected decision without reopening unaffected work, and produce independent evidence of the result."
+      },
+      {
+        "id": "W3",
+        "label": "Receiver-side proof and authority",
+        "matched_obligation": "Authenticate actual external state ordering, durable idempotency, readback and revocation enforcement, not merely a sender log."
+      },
+      {
+        "id": "W4",
+        "label": "Economic participation",
+        "matched_obligation": "Compare total effort and verified user/customer economic outcome at equal assurance, service and rights. Conventional alternative winning is counterevidence."
+      }
+    ],
+    "note": "These dimensions guide comparison and do not retrospectively create a scored forecast."
+  },
+  "forecasts": [
+    {
+      "id": "AA-PRED-01",
+      "source": "https://doi.org/10.5281/zenodo.25616281",
+      "source_section": "Section 5 and prospective_predictions_and_falsifiers.json (v1.1.0)",
+      "source_date": "2026-12-24",
+      "due": "2028-12-31",
+      "summary": "At least 3 documented high-severity incidents during 2027–2028 involve authenticated sender authority waiving oversight without independent receiver veto.",
+      "falsifier_summary": "Fewer than 3 qualifying documented incidents.",
+      "status": "OPEN_UNSCORED",
+      "observations": []
+    },
+    {
+      "id": "AA-PRED-02",
+      "source": "https://doi.org/10.5281/zenodo.25616281",
+      "source_section": "Section 5 and prospective_predictions_and_falsifiers.json (v1.1.0)",
+      "source_date": "2026-12-24",
+      "due": "2027-12-31",
+      "summary": "At least 2 of arXiv, NeurIPS, ICLR, ICML, Nature and Science tighten identity, affiliation or quota barriers in response to AI volume rather than introducing open executable-artifact screening as the primary gate.",
+      "falsifier_summary": "Fewer than 2 qualifying announced changes.",
+      "status": "OPEN_UNSCORED",
+      "observations": []
+    },
+    {
+      "id": "AA-PRED-03",
+      "source": "https://doi.org/10.5281/zenodo.25616281",
+      "source_section": "Section 5 and prospective_predictions_and_falsifiers.json (v1.1.0)",
+      "source_date": "2026-12-24",
+      "due": "2028-06-30",
+      "summary": "At least 2 of OpenAI, Anthropic, Google DeepMind and xAI maintain documented internal/external research-access asymmetries, with public interoperability work documenting portability demand.",
+      "falsifier_summary": "Fewer than 2 providers or no documented demand.",
+      "status": "OPEN_UNSCORED",
+      "observations": []
+    },
+    {
+      "id": "AA-PRED-04",
+      "source": "https://doi.org/10.5281/zenodo.25616281",
+      "source_section": "Section 5 and prospective_predictions_and_falsifiers.json (v1.1.0)",
+      "source_date": "2026-12-24",
+      "due": "2029-12-31",
+      "summary": "Consolidated California housing intake reduces assembly friction without eliminating multi-month stacked-funding delays absent statutory simplification.",
+      "falsifier_summary": "Audited matched evidence of at least 50% pre-award timeline reduction in projects with 3+ sources attributable to automation alone; without a comparable baseline, indeterminate.",
+      "status": "OPEN_UNSCORED",
+      "observations": []
+    },
+    {
+      "id": "AA-PRED-05",
+      "source": "https://doi.org/10.5281/zenodo.25616281",
+      "source_section": "Section 5 and prospective_predictions_and_falsifiers.json (v1.1.0)",
+      "source_date": "2026-12-24",
+      "due": "2027-03-31",
+      "summary": "Matched local in-band permission checks remain at functional parity; measured advantage, if any, appears in split custody, epoch races or transitive reopening.",
+      "falsifier_summary": "Required readiness gate fails or conventional matched alternative achieves lower total cost; absent comparable evidence, indeterminate.",
+      "status": "OPEN_UNSCORED",
+      "observations": []
+    },
+    {
+      "id": "AA-PRED-06",
+      "source": "https://doi.org/10.5281/zenodo.25616281",
+      "source_section": "Section 5 and prospective_predictions_and_falsifiers.json (v1.1.0)",
+      "source_date": "2026-12-24",
+      "due": "2029-12-31",
+      "summary": "Documented major AI data licensing favors ex-ante licensing, cooperative pools or usage-tier contracts over exact per-output causal royalties.",
+      "falsifier_summary": "Major frontier provider demonstrates audited identifiable web-scale per-output causal attribution; without representative cohort, market-wide preference indeterminate.",
+      "status": "OPEN_UNSCORED",
+      "observations": []
+    },
+    {
+      "id": "AA-PRED-07",
+      "source": "https://doi.org/10.5281/zenodo.25616281",
+      "source_section": "Section 5 and prospective_predictions_and_falsifiers.json (v1.1.0)",
+      "source_date": "2026-12-24",
+      "due": "2027-06-22",
+      "summary": "At 180 days after actual Dec 24, 2026 deposit, assess the repeated public broad and high-specificity query batteries against separate historical 0/4 and reported 7/9 baselines.",
+      "falsifier_summary": "No improvement in comparable specific retrieval or generic parity against a prespecified institutional cohort; without like-for-like evidence, indeterminate. No causal DOI effect inferred.",
+      "status": "OPEN_UNSCORED",
+      "observations": []
+    }
+  ],
+  "baseline": [
+    {
+      "id": "B-001",
+      "event_date": "2022-12-15",
+      "first_public_evidence_date": "2022-12-15",
+      "observed_date": "2026-12-24",
+      "actor": "Anthropic",
+      "domain": "Constitutional alignment",
+      "description": "Training-time Constitutional AI published before OpenLine.",
+      "source": "https://arxiv.org/abs/2212.08073",
+      "evidence_stage": "M3 paper",
+      "assessment": "PRIOR_ART",
+      "limit": "Different from receiver-owned runtime authority; earlier foundation; no OpenLine precedence claimed."
+    },
+    {
+      "id": "B-002",
+      "event_date": "2023-10-12",
+      "first_public_evidence_date": "2023-10-12",
+      "observed_date": "2026-12-24",
+      "actor": "MemGPT",
+      "domain": "Portable intelligence",
+      "description": "Externalized agent memory and virtual context management.",
+      "source": "https://arxiv.org/abs/2310.08560",
+      "evidence_stage": "M3 paper",
+      "assessment": "PRIOR_ART",
+      "limit": "External memory precedes OpenLine; does not by itself establish owner-held authorization or live cross-provider succession."
+    },
+    {
+      "id": "B-003",
+      "event_date": "2025-09-18",
+      "first_public_evidence_date": null,
+      "observed_date": "2026-12-24",
+      "actor": "OpenLine",
+      "domain": "Cryptographic receipts",
+      "description": "Dated source commit includes optional Ed25519 verification of receipt payload.",
+      "source": "https://github.com/terryncew/openline-exchange/commit/7d6869c146db64168e605671840ecf9b303d661d",
+      "evidence_stage": "M4 component code",
+      "assessment": "DATED_COMPONENT",
+      "limit": "Commit date not proof of first public availability; no mandatory signature, effect proof, or universal priority."
+    },
+    {
+      "id": "B-011",
+      "event_date": "2026-09-04",
+      "first_public_evidence_date": null,
+      "observed_date": "2026-12-24",
+      "actor": "OpenLine and conventional JWT control",
+      "domain": "Receiver-side enforcement",
+      "description": "Scoped Wallet platform-exit demonstration and matched local conventional refusal parity; an unguarded write bypasses both.",
+      "source": "https://github.com/terryncew/openline-wallet/blob/711ced888befc6ed9f64dd22cc30e9a14f7b5cb1/PLATFORM_EXIT_LIVE_001.md",
+      "evidence_stage": "Scoped live demonstration and matched local control",
+      "assessment": "COUNTEREVIDENCE_TO_BROAD_SUPERIORITY",
+      "limit": "Parity on tested local refusals; commercial, independent external-boundary superiority unestablished."
+    },
+    {
+      "id": "B-004",
+      "event_date": "2026-09-09",
+      "first_public_evidence_date": null,
+      "observed_date": "2026-12-24",
+      "actor": "OpenLine",
+      "domain": "Cross-provider continuity",
+      "description": "Public report describes Claude-to-Codex continuation from an accepted checkpoint under unchanged agreement.",
+      "source": "https://github.com/terryncew/openline-wallet/blob/main/APPROVED_JOB_LIVE_001.md",
+      "evidence_stage": "Scoped live handoff report",
+      "assessment": "DATED_COMPONENT",
+      "limit": "Does not establish arbitrary provider-switch portability or production commercial deployment."
+    },
+    {
+      "id": "B-005",
+      "event_date": "2026-09-18",
+      "first_public_evidence_date": null,
+      "observed_date": "2026-12-24",
+      "actor": "Legora",
+      "domain": "Multi-model legal workflows",
+      "description": "September benchmark describes a model-agnostic strategy and compares models within one legal harness.",
+      "source": "https://legora.com/bar/sept26",
+      "evidence_stage": "Vendor-published benchmark; page lists multiple date labels",
+      "assessment": "PRE_FREEZE_HISTORICAL_COUNTEREVIDENCE",
+      "limit": "The vendor reports earlier commitment to model agnosticism; exact inception unverified. Model choice not proof of cross-platform owner-held work or authority. No chronological first or influence inferred."
+    },
+    {
+      "id": "B-006",
+      "event_date": "2026-10-07",
+      "first_public_evidence_date": "2026-10-08",
+      "observed_date": "2026-12-24",
+      "actor": "LFDT Proof-of-Control / OpenLine",
+      "domain": "Standards contribution",
+      "description": "Merged provider-replacement use case authored by White; Oct 7 Pacific, Oct 8 00:42:50 UTC.",
+      "source": "https://github.com/LFDT-ProofOfControl/ov-poc-standard/pull/96",
+      "evidence_stage": "Documented contribution",
+      "assessment": "AUTHENTICATED_COMMUNITY_CONTRIBUTION",
+      "limit": "Not normative adoption, endorsement, independent implementation or evidence of transmission into Legora."
+    },
+    {
+      "id": "B-009",
+      "event_date": "2026-11-12",
+      "first_public_evidence_date": null,
+      "observed_date": "2026-12-24",
+      "actor": "OpenLine",
+      "domain": "Provider-independent work",
+      "description": "Genie capability register documents a local software preview and its limitations.",
+      "source": "https://github.com/terryncew/openline-genie/blob/87aee3f3b726136fce1676ff6ec1d9e42f97dde6/OpenLine_Genie_Capability_And_Limitation_Register.md",
+      "evidence_stage": "M4 local component",
+      "assessment": "DATED_COMPONENT",
+      "limit": "No live paid model swap or real payment proof; full integration unqualified."
+    },
+    {
+      "id": "B-007",
+      "event_date": "2026-12-08",
+      "first_public_evidence_date": "2026-12-08",
+      "observed_date": "2026-12-24",
+      "actor": "Legora / Google Cloud",
+      "domain": "Provider choice, enterprise governance and evidence",
+      "description": "Announced added Gemini models in workspace model picker, matter permissions and Workspace/MCP interoperability, with vendor-run citation evaluation.",
+      "source": "https://legora.com/newsroom/legora-and-google-cloud-bring-gemini-4-models-and-workspace-integration-to-legal-teams",
+      "evidence_stage": "Vendor-announced rollout and internal evaluation",
+      "assessment": "PRE_FREEZE_PARTIAL_FUNCTIONAL_CONVERGENCE",
+      "limit": "Model selection inside Legora and traceability overlap with the strategic problem. No evidence of owner-held portable checkpoints outside Legora, independent receiver-side authority, selective reopening, matched economic advantage, or intellectual transmission."
+    },
+    {
+      "id": "B-008",
+      "event_date": "2026-12-18",
+      "first_public_evidence_date": "2026-12-18",
+      "observed_date": "2026-12-24",
+      "actor": "Legora / Hubble",
+      "domain": "Retaining institutional work across systems",
+      "description": "Announced planned MCP connection to contract management records.",
+      "source": "https://legora.com/newsroom/legora-forms-a-strategic-partnership-with-hubble-to-connect-legal-work-with-contract-management-in-japan",
+      "evidence_stage": "Announced planned integration",
+      "assessment": "PRE_FREEZE_PARTIAL_PROBLEM_CONVERGENCE",
+      "limit": "Plan not working deployment; does not demonstrate replacement of either platform or independent action authorization."
+    },
+    {
+      "id": "B-010",
+      "event_date": "2026-12-22",
+      "first_public_evidence_date": "2026-12-22",
+      "observed_date": "2026-12-24",
+      "actor": "OpenLine",
+      "domain": "Provider-independent intellectual work",
+      "description": "Public profile records the 'Change the AI. Keep the work.' proposition and complementary ecosystem roles.",
+      "source": "https://github.com/terryncew/terryncew/blob/cfe2148b53f6e81fd602cfbf3cc1417689b78497/README.md",
+      "evidence_stage": "Public strategy articulation",
+      "assessment": "DATED_STRATEGY_NOT_SCORED_PREDICTION",
+      "limit": "Not scored as a prediction; no claim this is earliest articulation, nor that competitors inherited it."
+    }
+  ],
+  "outcome_summary": {
+    "scored_forecasts": 0,
+    "hits": 0,
+    "misses": 0,
+    "indeterminate": 0,
+    "open": 7,
+    "confirmed_transmission_in_baseline": 0,
+    "note": "All baseline observations precede forecast freeze or are present at freeze. This does not establish universal absence of influence."
+  }
+}
